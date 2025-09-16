@@ -1,0 +1,23 @@
+# assets
+/Data/bgimage/
+/Data/bgm/
+/Data/fgimage/
+/Data/ui/
+/Data/se/
+/Data/voice/
+
+# System
+/plugin/
+/savedata/
+
+# Miscellaneous
+*.log
+*.exe
+*.jpg
+*.png
+!/Data/system/*.png
+
+# You can put your custom scripts here
+/scripts/
+/static/
+

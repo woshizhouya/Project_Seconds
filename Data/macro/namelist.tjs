@@ -1,0 +1,32 @@
+(const) [
+ (const) %[
+  "name" => "主角",
+  "face" => "",
+  "color" => "0xfdeff2",
+  "tag" => "主角"
+ ],
+ (const) %[
+  "name" => "路人",
+  "face" => "",
+  "color" => "0xfdeff2",
+  "tag" => "路人"
+ ],
+ (const) %[
+  "name" => "夏目 静音",
+  "face" => "",
+  "color" => "0xfdeff2",
+  "tag" => "夏目 静音"
+ ],
+ (const) %[
+  "name" => "十文字 雪绘",
+  "face" => "",
+  "color" => "0xfdeff2",
+  "tag" => "十文字 雪绘"
+ ],
+ (const) %[
+  "name" => "濑尾 翼",
+  "face" => "",
+  "color" => "0xfdeff2",
+  "tag" => "濑尾 翼"
+ ]
+]

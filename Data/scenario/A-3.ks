@@ -1,0 +1,1172 @@
+*start|A-3
+@dia
+@history output="true"
+;隐藏对话框
+@hidemes
+;切黑屏
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@freeimage layer="0" page="back"
+@freeimage layer="1" page="back"
+@trans method="crossfade" time="500"
+@wt
+;转场场景音效
+@backlay
+@image layer="stage" page="back" storage="a2_yukie_read" visible="true"
+@trans method="crossfade" time="500"
+@wt
+@playse storage="transition_1"
+@ws canskip=true
+;标题语音切黑屏
+@playse storage="title_title-yukie_add_jp"
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@trans method="crossfade" time="500"
+@wt
+;显示对话框
+@ws canskip=true
+@showmes
+@fadeinbgm storage="hero" time="1200"
+@主角
+…………唉。 [w]
+@backlay
+@image layer="stage" page="back" storage="domitory_room_night" visible="true"
+@freeimage layer="0" page="back"
+@trans method="crossfade" time="500"
+@wt
+@r
+我不禁叹了一口气，将手中的控制器随手扔在桌面上。 [w]
+@r
+面前的电脑屏幕上，我操作的主角正无助地躺倒在地面上，身边散落着一地蓝色的光柱。 [w]
+@r
+但此时的我已经无心继续操作，只是默默地看着屏幕上的画面。 [w]
+@主角
+（唉。） [w]
+@r
+我不禁在心里又叹了一口气。 [w]
+@playse storage="phone_unlock"
+@r
+打开手机，我确认了一下当前的时间。已经是十一点半了。 [w]
+;@backlay
+;@trans layer="base" time="500" method="crossfade"
+;@action time="0" zoom="200" layer="stage" page="back" module="LayerNormalZoomModule"
+;@wt
+;@wact layer="stage"
+;[TODO] 检查这一镜头的坐标
+@r
+在离开活动室之后，我和平常一样去食堂吃晚饭，然后在校园里转了一圈，最后回到寝室里处理作业。 [w]
+@r
+上课，下课，去活动室，去吃饭，在校园里散步，最后回到宿舍休息。 [w]
+@stopse
+@r
+自从来到芳甲大学之后，除非是被学姐临时塞了工作，或者是每月一次的纪念日时会有所不同。 [w]
+@r
+否则在这些日子之外的每一天里，我的日常活动几乎就是固定的这几项。 [w]
+@r
+——今天也是如此。我几乎是一丝不苟的遵照着我的日常流程，一如既往地完成着每一件待办事项。 [w]
+@r
+然而，看起来我今天的日常，将要被不可避免的打乱了。 [w]
+@主角
+（怎么办……要去吗？） [w]
+@r
+自从离开活动室后，我的心中就一直游荡着一种莫名的焦躁感。 [w]
+@r
+拜此所赐，整整一个晚上我都没有办法静下心来，就连游戏都无法让我集中精神。 [w]
+@r
+这份焦躁感的源头我自然心里有数——正是下午在教室里，和那个年级第一的女生的对话。 [w]
+@r
+就算我极力地不去想起那段对话，夏目的声音仿佛仍然回荡在我耳边。 [w]
+;@stopaction layer="stage"
+;@action time="0" zoom="100" layer="stage" page="back" module="LayerNormalZoomModule"
+;@wact layer="stage"
+@backlay
+@image layer="5" page="back" storage="fliter_memory_" visible="true" left="0" top="0"
+@image layer="stage" page="back" storage="classroom" visible="true" left="0" top="0"
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_3_calm" visible="true"
+@trans method="universal" time="700" vague="64" rule="23"
+@wt
+;[需求]filter = 回忆
+@vo storage="A-3_ebf9c630_jp"
+@夏目 静音
+是这样吗...那就把这个当作还你的人情吧。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_6e6af680_jp"
+@夏目 静音
+今晚12点，去绿园一趟吧。会有好事发生的。 [w]
+@backlay
+@freeimage layer="5" page="back"
+@image layer="stage" page="back" storage="domitory_room_night" visible="true"
+@freeimage layer="0" page="back"
+@trans method="universal" time="700" vague="64" rule="22"
+@wt
+@主角
+（所谓好事……究竟是在指什么呢？） [w]
+@r
+我站起身来，向窗外瞄了一眼。 [w]
+@r
+外面的景色已然被伸手不见五指的漆黑所覆盖，只有附近的路灯还散发着几分光芒。 [w]
+@主角
+（而且偏偏还是挑在这个时候……还是在绿园里面……） [w]
+@r
+我眯着眼睛，试图看清窗外的景象。 [w]
+@r
+被黑暗所笼罩的街道上空无一人，只有近处的路灯下有几对小情侣正在牵着手交谈。 [w]
+@pausebgm
+@主角
+（……难道说————） [w]
+@playse storage="heart_fast" loop="true"
+@r
+我的心跳骤然开始加速。血液流向我的面部。 [w]
+十文字学姐在活动室里发表的走桃花之类的胡话也突然回响在我耳边。 [w]
+@r
+虽然学姐一天到晚都不正经，但她的观察力却是实打实的。难道她真的看出了什么端倪？ [w]
+@主角
+（——不不不，再怎么说也不可能吧。） [w]
+@主角
+（我们加一起一共才见了两次，再怎么说也有点太快了吧。） [w]
+@主角
+（不过仔细想想，今天下午我们好像一直在聊关于我的事……） [w]
+@主角
+（……虽然我们聊得不多，但她对我的评价似乎还挺正面的？） [w]
+@r
+想到这里，我不禁有些飘飘然起来。 [w]
+@主角
+（唉，当时怎么没再和她多聊几句，至少弄清楚她对我的看法也好。） [w]
+@主角
+（这么说来，我除了年级第一的优秀生这个身份之外，还对她一无所知呢。） [w]
+@主角
+（不过她成绩这么好，外表也这么漂亮，性格还很平易近人，只能用完美无缺来形容了。） [w]
+@主角
+（如果心没有患上绝症的话，是不是也会像她一样——） [w]
+@stopse
+@r
+我心中的焦躁终于得以稍微平息下来。 [w]
+@resumebgm
+@r
+取而代之的是些许的冷静，以及埋藏在更深处的悔恨。 [w]
+@主角
+…… [w]
+@r
+不再盯着窗外渐行渐远的那对情侣，我转而低下头来，确认当前的时间。 [w]
+@r
+十一点四十五。如果要动身的话，现在已经不早了。 [w]
+@playse storage="sigh_male_1"
+@r
+我最后叹了一口气。 [w]
+@主角
+（走吧。） [w]
+@主角
+（既然是要拒绝对方，让对方等太久也不好。） [w]
+@playse storage="close_computer"
+@r
+我合上电脑的屏幕，拿上手机，向着绿园奔去。 [w]
+@fadeoutbgm time="600"
+@stopse
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@trans method="universal" rule="00" time="700" vague="32"
+@wt
+@wait time="500"
+@backlay
+@image layer="stage" page="back" storage="greengarden_entrance_night" visible="true"
+@freeimage layer="0" page="back"
+@trans method="universal" rule="00" time="700" vague="32"
+@wt
+@fadeinbgm time="1200" storage="night_insect_2_bgm"
+坐落在芳甲大学中心的绿园虽然占地面积比不上其他公园，但已经足够满足校内的教职工与学生的需求——甚至有些赘余。 [w]
+@r
+园内池塘、步道、长椅、亭子等设施一应俱全，不仅是学生课后放松心情的好去处，也是附近大爷大妈饭后遛弯的首选之处。 [w]
+@r
+当然，这些都是白天才能见到的景象。 [w]
+@r
+到了晚上，平时热闹的绿园显得格外的空旷与寂静，只有草木中传来的蝉鸣声回荡在夏季晚间特有的湿热空气中。 [w]
+@wb
+@r
+本应从天空中倾泻而下的月光也被高耸的树木所遮蔽，只有稀疏的几盏路灯照亮着园中的主要道路。 [w]
+@r
+而我则正站在这空无一人的绿园的中心，静静等待着某件事——或者说某个人——的到来。 [w]
+@主角
+（……已经等了多久了？） [w]
+@playse storage="phone_unlock"
+@r
+我再次低头打开手机。 [w]
+@r
+时间已然来到了十二时二十分，而我本以为会出现的人物却依旧没有现身。 [w]
+@stopse
+@playse storage="wind_gentle"
+@r
+在吹了半小时多的风之后，我的头脑也似乎终于冷静了下来。 [w]
+@主角
+（仔细想想，这又不是galgame，怎么会有刚见面两次的女生突然喜欢上我这种事？） [w]
+@主角
+（我刚才究竟都在想些什么啊……） [w]
+@r
+终于恢复理智的我不禁抱起了头。 [w]
+@r
+三十分钟前的我还在思考着夏目一会将对我说些什么，而我又要说些什么才能在拒绝对方的同时又不失礼貌。 [w]
+@r
+而在三十分钟的等待后，我好不容易思考出来的说辞化为了我人生中最不愿意回想起来的黑历史。 [w]
+@stopse
+@主角
+（还什么“非常感谢你的心意”……我是吃错了什么药才会这么想的…………） [w]
+@主角
+（都怪那个魔女，要不是她乱说什么走桃花之类的，我又怎么会这么想？） [w]
+@r
+我偷偷抬起头来，环视四周。 [w]
+@r
+此时我的脸已然羞愧得发红，恨不得找个地缝钻下去。 [w]
+@r
+所幸深夜的绿园里半个人影都看不见，没有人见证我如今的这副窘样。 [w]
+@主角
+（……赶紧回去吧，别在这里傻等了。） [w]
+@主角
+（还说会有好事发生，这一晚上最大的好事就是认清了自己的愚蠢。） [w]
+@r
+摸了摸身上被叮出来的蚊子包，我不禁在心底暗暗咒骂起那个神秘的年级第一。 [w]
+;[剧本注]这里建议两仪润一下/大家crosscheck一下，我有点害怕把夏目的人设写崩或者踩雷区，GINKA教训在前
+@主角
+（看来这回是彻底落入了她的圈套之中。） [w]
+@主角
+（大半夜跑到绿园里面站了半个点，就是因为她那不知所谓的一句话——） [w]
+@r
+想到这里，我又不禁想起今天下午——哦不，应该是昨天下午了——我们的那段对话。 [w]
+@backlay
+@image layer="5" page="back" storage="fliter_memory_" visible="true"
+@image layer="stage" page="back" storage="classroom" visible="true"
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_3_calm" visible="true"
+@trans method="universal" time="700" vague="64" rule="23"
+@wt
+;[需求]filter = 怀旧
+@vo storage="A-3_ebf9c631_jp"
+@夏目 静音
+是这样吗...那就把这个当作还你的人情吧。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_6e6af681_jp"
+@夏目 静音
+今晚12点，去绿园一趟吧。会有好事发生的。 [w]
+@backlay
+@freeimage layer="5" page="back"
+@image layer="stage" page="back" storage="greengarden_entrance_night" visible="true"
+@freeimage layer="0" page="back"
+@trans method="universal" time="700" vague="64" rule="22"
+@wt
+@r
+她在离开前所露出的，那个带着一丝悲伤的微笑，并不像是打算捉弄别人的人所会露出的表情。 [w]
+@r
+那副表情就好像，她对我，或者我们之间存在的某样东西——抱有一种深深的无奈。 [w]
+@r
+我不禁思考起来。 [w]
+@r
+究竟是因为什么，能让夏目露出那样一副神情，并对我说出那两句话？ [w]
+@r
+不过，蚊子的嗡嗡声很快就打断了我的思考。 [w]
+@主角
+（说到底我本来也不是很了解那个年级第一，也没办法知道她到底在想些什么。） [w]
+@主角
+（而且就算闹出了天大的笑话，我也确实在绿园里等到了十二点。所谓的好事根本就没发生。） [w]
+@r
+我挥手将身边的蚊子驱赶开，再次看了下手机。时间已经来到十二点半。 [w]
+@主角
+（够了。回去吧。） [w]
+@playse storage="step_one"
+@r
+我一边盘算着回去怎么对那个可恶的魔女施加报复，一边迈步准备离开绿园。 [w]
+@r
+什么凯尔特通灵术是吧。等我回去统统给你掉包成聊斋志异。 [w]
+@stopse
+@r
+然而，我还没迈出几步，就再次停住了脚步。 [w]
+@r
+并不是因为夏目终于来了——拜托，我早就不再幻想那种事了。 [w]
+@r
+我之所以再次停住脚步，是因为在本应空无一人的绿园中，有一个不知名的白色物体正在缓慢移动。 [w]
+@fadeoutbgm time="1200"
+@backlay
+@image page="back" layer="stage" storage="greengarden_entrance_night" left="-450"
+@action time="0" zoom="150" layer="stage" page="back" module="LayerNormalZoomModule"
+@wact layer="stage"
+@trans time="500" method="crossfade"
+@wt
+;[TODO] 检查这一镜头的坐标
+@action start="0" end="900" time="14000" layer="stage" module="LayerLoopMoveXModule"
+@fadeinbgm storage="thecrowd_bgm" time="1200"
+@r
+那个物体与我之间隔着一整片树林，再加上光照不加，我只能透过树枝之间的缝隙隐隐约约看到一个模糊的白色影子。 [w]
+@r
+要不是我刚刚闹出了天大的笑话，格外在意周围有没有人，或许我都根本不会注意到这个物体吧。 [w]
+@r
+虽说半夜的绿园通常人迹罕至，但有像我一样的傻子在这个时间来到绿园也并不稀奇，我也没必要去大惊小怪。 [w]
+@wb
+@r
+然而此时的我格外确定，那白色的影子绝对不是人或者动物的。 [w]
+@r
+原因很简单——那个影子正在缓缓上升，如今已经彻底离开了地面。 [w]
+@playse storage="se_si"
+@r
+我倒吸了一口凉气。 [w]
+@主角
+（这…………难道就是那个年级第一嘴里的“好事”？） [w]
+@r
+夏夜独有的潮湿空气再次吹过我的脸颊，但我此时却觉得这阵风分外的冰冷。 [w]
+@stopse
+@r
+远处高耸的树木与聒噪的虫鸣声卷杂着阴影直向我压迫过来，就连身旁的路灯也无法驱散这份黑暗。 [w]
+@playse storage="fist_clenched"
+@r
+我不禁在手中捏了一把汗。 [w]
+@r
+如果此时有别人在场，看到我的这副模样，一定会捧着肚子嘲笑我都多大一个人了还怕鬼吧。 [w]
+@r
+我自己也很清楚，鬼这种东西根本不存在——这可以算得上是再基础不过的常识了。 [w]
+@stopse
+@r
+但或许是和那个魔女共处了太久的原因，或许是我自己经历的原因，也或许是两者皆有。 [w]
+@r
+我心中的“常识”与一般人截然不同——早就被发生过的各种事扭曲的七荤八素。 [w]
+@主角
+（……） [w]
+@r
+我咽了口吐沫，脑海中回想起下午抱着那本大部头《凯尔特通灵术详解教程》的学姐。 [w]
+@r
+虽然我向来对学姐平日里看的那些杂学不置可否，但我深知，学姐在某些方面拥有着比一般人多得多的知识。 [w]
+@r
+我在很久以前也曾向学姐问起这些杂七杂八的知识的真伪，但学姐只是笑而不语。 [w]
+@r
+难道那个问题的答案在今天，就要以一种我最不愿意看到的方式，呈现出来了吗？ [w]
+@主角
+（…………） [w]
+@r
+但是为什么，为什么偏偏是今天？ [w]
+@r
+一切都太奇怪了。 [w]
+@r
+无论是教室里的偶遇，还是学姐的发言，再到我今晚的遭遇，全都太奇怪了。 [w]
+@r
+年级第一的大家闺秀突然坐到教室的角落里，还在一年未曾谋面的前提下叫我半夜前往绿园。 [w]
+@r
+学姐——她倒是平常就很怪，今天相比于平常也不算奇怪——在不知道详细情况的前提下劝我应约，还刚好读着那本充满了鬼画符的通灵术详解。 [w]
+@r
+而我则是抛弃了我的平凡日常，傻傻的来到绿园挨了一顿蚊子咬，出了大笑话之后紧接着又撞上了幽灵。 [w]
+@r
+这一切的一切，都太诡异了。 [w]
+@主角
+（………………） [w]
+@r
+难道这一切都是学姐的阴谋？这样许多地方便都能解释得通了。 [w]
+@r
+考虑到那个魔女的性格的话，或许确实有可能。 [w]
+@r
+但她的目的又是什么？单纯的拿我找乐子？还是说想要打破我的日常？ [w]
+@r
+但最清楚我不需要什么虚假的“奇迹”的，不应该正是她吗？ [w]
+@r
+我脑中一时思绪万千，站在原地一动不动，只是死死盯着那个白色的幽灵。 [w]
+@r
+在我思考的期间，幽灵一般的影子已经慢慢漂浮到了两米左右的高度，如今正在空中左右移动。 [w]
+@r
+但不知为何，幽灵的移动十分不规律——就仿佛是失去了力量，正在随风飘荡一般。 [w]
+@主角
+（……好吧。） [w]
+@主角
+（不管你是什么来头，就让我会会你。） [w]
+@playse storage="grass_4"
+@r
+我转向那个幽灵所在的区域，咬了咬牙，钻进了眼前的树丛中。 [w]
+@stopse
+;[需求]transform = scan_left_to_right
+@playse storage="step_one"
+@fadeoutbgm time="600"
+@stopaction layer="stage"
+;切黑屏
+@backlay
+@image page="back" layer="stage" storage="black" left="0" top="0"
+@action time="0" zoom="100" layer="stage" page="back" module="LayerNormalZoomModule"
+@wact layer="stage"
+@trans  time="500" method="crossfade"
+@wt
+;等待
+@wait time="2000"
+;新场景
+@backlay
+@image layer="stage" page="back" storage="greengarden_night" visible="true"
+@trans method="crossfade" time="500"
+@wt
+@fadeinbgm storage="night_insect_2_bgm" time="600"
+@stopse
+@r
+沿着小道穿过树林，呈现在我眼前的是一片空地，而远处则是布满莲叶的人工湖。 [w]
+@r
+离开了树荫的遮蔽，皎洁的月光径直地洒在湖面与空地上，让这夜晚更增添了几分神秘感。 [w]
+@fadeoutbgm time="600"
+@r
+方才还萦绕着的蝉鸣声仿佛也被这片月光所净化一般突然消失，耳边只剩下我自己的呼吸声与心跳声。 [w]
+@r
+而我所追逐的那个白色的幽灵，就在这片空地的上方。 [w]
+@wb
+@r
+我屏住呼吸，将身体藏进空地附近的草丛中，慢慢抬起头。于是—— [w]
+@r
+我亲眼见到了奇迹。 [w]
+@fadeinbgm storage="park" time="1200"
+@backlay
+@image layer="stage" page="back" storage="a1_tsubasa_fly" visible="true"
+@trans method="crossfade" time="700"
+@wt
+@r
+那白色的身影并非幽灵，而是一位身着白色连衣裙的少女。 [w]
+@r
+此时她正悬浮在距离地面约一米的空中，月光轻柔地洒在她身上。 [w]
+@r
+她双眼紧闭，长长的睫毛在眼下投出淡淡的阴影。双手在胸前合十，姿态虔诚而安详。 [w]
+@r
+一阵微风悄然拂过。少女樱色的长发仿佛被无形的手托起，在夜空中无声地飘散、舞动。 [w]
+@r
+与随风舞动的长发相呼应，她纯白的裙摆也微微扬起，露出纤细的脚踝和赤足。 [w]
+@wb
+@r
+少女的身体如古希腊的大理石雕像般典雅圣洁，而我就如同闯误入圣地的阿克泰翁一样，只能尽全力控制住呼吸。 [w]
+@r
+此刻，我的心中只有纯粹的赞叹—— [w]
+@r
+神啊，您为何能够创造出这样一副无比美丽的景象呢。 [w]
+@主角
+（………………） [w]
+@r
+正当我陶醉于眼前这幅副震撼人心的艺术品时，作为构图核心的少女突然发生了变化。 [w]
+@backlay
+@image layer="stage" page="back" storage="a3_tsubasa_fly_frown" visible="true"
+@trans method="crossfade" time="700"
+@wt
+@r
+方才还露出一副安详神情的少女此刻突然皱起了眉头。 [w]
+@r
+她的身体也不再保持那仿佛浑然天成一般的姿势，而是愈发前倾。 [w]
+@r
+一直观察着着少女的我也终于回过神来。 [w]
+@主角
+（这是……怎么回事？发生了什么了吗？） [w]
+@r
+还没等我来得及进一步反应，情况突然发生了变化。 [w]
+@r
+方才还静静漂浮着的少女此时突然在空中跳起了舞。 [w]
+@r
+不，如果说那是舞蹈的话，也未必太过没有规律了。 [w]
+@r
+她的身体在空中加速、减速、旋转，简直就像是被放大到了宏观下的布朗运动一般。 [w]
+@主角
+（这是……失控了吗？） [w]
+@主角
+（如果这样的话，那她绝对也是——） [w]
+@r
+正当在我陷入思考的同时，少女如同一架失速的飞机，开始向我藏身的草丛里滚转着俯冲过来。 [w]
+@r
+她紧闭着的双眸终于睁开，但从粉色的双瞳中透露出来的并非先前的淡然自若，而是恐惧。 [w]
+@action layer=stage module=LayerWaveActionModule vibration=30 cycle=90 time=1500
+@action layer=stage module=LayerJumpActionModule vibration=30 cycle=90 time=1500
+@vo storage="A-3_418ab9c0_jp"
+@npc id="少女"
+啊啊啊啊啊———— [w]
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@trans method="crossfade" time="700"
+@wt
+@r
+意识到已经来不及避让的我闭上了双眼。 [w]
+@wact canskip="true"
+@r
+古人云，朝闻道，夕死可矣。 [w]
+@r
+既然已经亲眼见证了此般奇迹，那么若是要我在此为这份奇迹献出生命，我也不会有丝毫的怨言。 [w]
+@主角
+（对不住了，心。明明才刚刚找到你存在的证据——） [w]
+@fadeoutbgm time="1200"
+@playse storage="strike_1"
+@ws canskip="true"
+@playse storage="grass_falldown"
+一瞬间，一股强劲的冲击从上方传来，从我的背部瞬间传递至全身。 [w]
+@r
+我的意识也随之陷入了黑暗之中。 [w]
+@r
+………… [w]
+@r
+…………………… [w]
+@stopse
+@fadeinbgm storage="night_insect_2_bgm" time="1200"
+@主角
+我好像……没事？ [w]
+@r
+尽管从空中落下来的势头十分吓人，但少女实际砸到我身上时却并没有携带多少动能。 [w]
+@r
+意识丝毫没有中断的迹象。虽然被砸中的身体仍然还有些疼痛，不过似乎也就仅此而已。 [w]
+@fadeoutbgm time="600"
+@backlay
+@image layer="stage" page="back" storage="greengarden_night" visible="true"
+@trans method="crossfade" time="700"
+@wt
+@fadeinbgm time="200" storage="tubasa"
+@playse storage="grass_6"
+@r
+我从地上爬起来，环顾了一下四周。刚刚坠落的少女就在我身旁不远处。 [w]
+@r
+她娇小的身躯躺倒在草丛中，如今正紧闭着双眼。一头粉色的长发散落在地上。 [w]
+@r
+劫后余生的我不禁为少女轻盈的体型感到庆幸。 [w]
+@stopse
+@wb
+@主角
+（如果砸在我身上的是个大只佬的话，那我可能真的要去见心了吧……） [w]
+@r
+正当我为方才的遭遇而感到后怕之时，少女终于再次睁开了双眼。 [w]
+@r
+她先是坐起身来左右摇头，确认了现场以及自身的情况。 [w]
+@r
+随后，她转过头来，直勾勾盯着我的双眼。 [w]
+@r
+气氛突然显得有些尴尬。 [w]
+@r
+我挠了挠头，正准备要说些什么，却被少女抢先一步—— [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_sad" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_01b84950_jp"
+@npc id="少女"
+（小声）…………看到了吗？ [w]
+@r
+少女的双唇一开一合，似乎想要对我说些什么。 [w]
+@r
+但她的声音实在是过于微弱，我实在是无法听清。 [w]
+@主角
+……嗯？什么？ [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_ba6c81d0_jp"
+@npc id="少女"
+你……你都看到了吗？ [w]
+@主角
+呃，是这样的———— [w]
+@r
+我一瞬间迟疑了一下是否要找个什么借口搪塞过去，但随即便放弃了。 [w]
+@r
+毕竟都已经现在这样了，再说什么没看到也实在是太假了。 [w]
+@r
+更何况现在的我也对这名少女小小身体里隐含的秘密感到十分好奇。 [w]
+@主角
+如果你指的是你刚才漂浮在空中的话，那我确实是都看到了。 [w]
+@r
+听到我的回答之后，少女似乎受到了打击一般当场愣住。 [w]
+@r
+她原本红润的脸蛋此时正逐渐失去血色，仿佛要溶解在这皎白的月光之中。 [w]
+@r
+我见状连忙补充道。 [w]
+@主角
+不过你也不用着急，我十分理解你的心情—— [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_3ae6b6a0_jp"
+@npc id="少女"
+我——。 [w]
+@主角
+我？ [w]
+@playse storage="touch_shoulder"
+@r
+少女突然坐起身来，以惊人的魄力抓住我的双肩，同时用仿佛快要哭出来的声音说道—— [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@stopse
+@vo storage="A-3_4a6dcff0_jp"
+@npc id="少女"
+我什么都会做的，求求你了，不要把这件事说出去！ [w]
+@backlay
+@freeimage page="back" layer="0"
+@trans time="800" method="universal" rule="00" vague=10
+@wt
+;[需求]transform = scan_left_to_right
+@r
+在一番大费周章之后，我终于想办法让神秘少女冷静了下来。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@r
+此时的少女正惴惴不安地站在我的对面，眼神四处游移飘忽不定。 [w]
+@r
+抱歉了，我在心中默默念到。 [w]
+@r
+为了心的缘故，我今天一定要问个水落石出。 [w]
+@r
+放到平日里，我绝对不会抓着初次见面的人问这问那。 [w]
+@r
+就算是对方当着我的面飘在空中，还砸在了我身上。这都无所谓。 [w]
+@r
+但这是我第一次见到，有人能够用出与我的童年玩伴——中森心——一样的能力。 [w]
+@r
+自从心离开之后，我一直在寻找她那魔法一般的能力的证据。 [w]
+@r
+我已经找了太久太久了，甚至连我自己都几乎放弃了。 [w]
+@r
+但今天，千载难逢的机会终于落到了我的手上。而我这回绝不会错过。 [w]
+@主角
+那个—— [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_worried" visible="true"
+@trans time="800" method="universal" rule="01" vague=10
+@wt
+@r
+我甫一开口，少女便像触了电一般僵直在原地，用忐忑不安的眼神窥伺着我的神色。 [w]
+@r
+我不禁摇了摇头。 [w]
+@主角
+没关系，放轻松，我又不会吃了你。 [w]
+@主角
+首先让我做一下自我介绍。我是远山健一，今年大二。 [w]
+@主角
+那同学，你叫什么名字？ [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_8aaa0400_jp"
+@npc id="少女"
+濑尾……翼。 [w]
+@主角
+……抱歉，我没听清楚。能麻烦你再说一遍吗？ [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_39c18840_jp"
+@濑尾 翼
+我叫……濑尾翼。 [w]
+@主角
+那好，濑尾同学。 [w]
+@主角
+虽然我也不愿意相信，但是刚才这里确实发生了一些匪夷所思的事情。 [w]
+@主角
+不知道濑尾同学能否解答一下我心中的疑惑，这里到底发生了什么？ [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_b3d47e40_jp"
+@濑尾 翼
+这个…………那个……………… [w]
+@r
+看着眼前少女慌张的样子，我不由得扶住了头。 [w]
+@r
+看来我的做法还是太直接了，这样只会吓到这名名为濑尾翼的少女。 [w]
+@主角
+（……那个魔女……之前都是怎么做的来着？） [w]
+@r
+虽然不愿意承认，但是那个魔女——十文字学姐——确实在交涉方面有一手。 [w]
+@r
+我一边回忆着过去一年里学姐在各种交涉场合下的表现，一边拼尽全力重新组织着语言。 [w]
+@主角
+……这样吧，我们先不管这个了。 [w]
+@主角
+看同学这个样子，应该是大一的学生？ [w]
+@r
+虽然少女娇小的身材就是被误认为高中生也不为过，但我姑且还是用了猜测的语气。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_sad" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_ec1bd150_jp"
+@濑尾 翼
+……是的。我今年大一。 [w]
+@主角
+那不知道同学是什么专业的呢？ [w]
+@vo storage="A-3_1b607d70_jp"
+@濑尾 翼
+我，我是航空航天专业的。 [w]
+@主角
+那还真是巧了，我也是航空航天专业的。 [w]
+@主角
+你们现在在上什么课？如果课表没变的话，现在应该是在画工图？ [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_2af51f20_jp"
+@濑尾 翼
+啊，是的，工图确实是我们的必修课。 [w]
+@主角
+你们今年的大作业还是那个钩子的工程作图吗？ [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_8f0698d0_jp"
+@濑尾 翼
+啊对的，就是那个。学长难道去年也画过？ [w]
+@主角
+那当然了，还画过不止一次。 [w]
+@主角
+第一张本来都快画好了，结果最后不小心把纸划破了，只能重画。 [w]
+@主角
+那个圆规我一直都用不惯。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_e0046220_jp"
+@濑尾 翼
+是的，我也觉得那个圆规确实不好用！ [w]
+@vo storage="A-3_761443d0_jp"
+@濑尾 翼
+尤其是在画虚线的时候，一抬手整个圆就歪了，每次都要重调半天。 [w]
+@主角
+还有那个《航发概论》，不知道你们这届还有没有？ [w]
+@主角
+什么桨扇发动机、涡桨发动机，到最后我也没搞明白，只好死记硬背。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_99693690_jp"
+@濑尾 翼
+啊，这两个确实比较像，我当时也花了好久才看明白。 [w]
+@vo storage="A-3_a993e630_jp"
+@濑尾 翼
+我记得区别好像是在减速箱上———— [w]
+@r
+就这样，我与方才还漂浮在空中的神秘少女两人，在深夜空无一人的绿园中，讨论起了飞行器的原理。 [w]
+@r
+方才还畏畏缩缩的少女此时已经全然恢复了正常，现在正如同老师一般对我讲述着课上的知识。 [w]
+@r
+拜此所赐，我的学长架子也没能摆多久。 [w]
+@r
+毕竟我大一基本所有课都只听了第一节和最后一节，授课内容更是考完就忘。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_smile" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_8f6e68a0_jp"
+@濑尾 翼
+——所以说，这里还是要看涵道比上的区别，不能单看技术原理。 [w]
+@主角
+哦，你这一说我想起来了，好像确实是这样。 [w]
+@r
+我一边应付着濑尾同学的讲授，一边盘算着什么时候抛出我真正的问题。 [w]
+@r
+虽然我并不讨厌在月夜下与美少女共同探讨飞行器的奥秘，但再这样下去的话我大概是没机会发问了。 [w]
+@r
+看着眼前的少女并没有停止的意思，我只好生硬的转移话题。 [w]
+@主角
+那濑尾同学，我还有一个问题—— [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_f9b41a90_jp"
+@濑尾 翼
+不用叫我濑尾同学了。 [w]
+@vo storage="A-3_60d890a0_jp"
+@濑尾 翼
+我应该比学长年纪小吧，叫我翼就好了。 [w]
+@r
+我迟疑了一下，不过还是顺着她的话接着说了下去—— [w]
+@主角
+那翼同学，我这里还有一个问题。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_71a9faf0_jp"
+@濑尾 翼
+嗯，请说。 [w]
+@主角
+你刚才漂浮在空中的时候，用的又是那种发动机？ [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_bee11100_jp"
+@濑尾 翼
+………… [w]
+@r
+我试图通过玩笑来让我的问题显得不那么突兀，但是好像起到了副作用。 [w]
+@r
+只见翼脸上激动的神情顿时消失不见，抬起的头也再次垂了下去。 [w]
+@r
+怎么能在这种时候说出这么蹩脚的话，我不禁在心中开始对自己抱怨出来。 [w]
+@r
+不过幸运的是，在迟疑了一阵子之后，翼还是终于开口了。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_22af6e40_jp"
+@濑尾 翼
+……如果我说那和物理、工程毫无关系，而是出于某种魔法的力量的话—— [w]
+@vo storage="A-3_a08f91d0_jp"
+@濑尾 翼
+…………学长会相信我吗？ [w]
+@pausebgm
+@playse storage="heart_heavy" loop="true"
+@r
+我不禁摒住了呼吸。 [w]
+@r
+心脏剧烈地跳动着，大脑拼命抑制着想要大声叫喊的冲动。 [w]
+@r
+——自从心离开以来，我就一直在寻找着她存在过的证据。 [w]
+@r
+寻找着她那宛如童话般的能力的证据。 [w]
+@r
+然而，现实毕竟不是童话。我四处寻找，随即四处碰壁。 [w]
+@r
+在旁人的眼中，我大概是个奇怪宗教的信徒，或者是个患有妄想症的精神病患者吧。 [w]
+@r
+但我知道我不是——因为我亲眼见证过。 [w]
+@r
+魔法，奇迹，超能力。 [w]
+@r
+无论用哪个名词来描述，都无法充分表达我小时候的亲身体会所带来的震撼。 [w]
+@r
+然而，自从心离开之后，我就再也没见过这等场面。 [w]
+@r
+就算是与学姐的相遇也没能让我满意。 [w]
+@r
+毕竟用学姐的话来说，她与我口中所描述的心的能力，有着根本的区别。 [w]
+@r
+在近两年的寻找之后，我几乎已经要完全放弃。 [w]
+@r
+而我实在是没想到，在两年之后—— [w]
+@r
+我早已不再奢求的“奇迹”，会以这样一种方式，降临到我身上。 [w]
+@stopse
+@fadeinbgm storage="park" time="1200"
+@主角
+啊啊，当然了———— [w]
+@r
+我的声音大概已经开始颤抖了吧。 [w]
+@r
+我眼眶中饱含着的泪水有被对面的少女发现吗？ [w]
+@r
+不管了，这些如今都已不重要。 [w]
+@r
+现在最重要的是肯定对面的少女，肯定离去的心，最后肯定我自己—— [w]
+@主角
+——我怎么会不去相信呢。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_c7609080_jp"
+@濑尾 翼
+……学长，你怎么了？ [w]
+@主角
+抱歉，想起了一些过去的事。让你见笑了。 [w]
+@r
+我随手甩掉脸上的泪水，盯着露出一副担忧的神色的少女，再次开口说道—— [w]
+@主角
+我相信你，也相信你的飞行魔法。 [w]
+@主角
+所以，和我讲讲，你的这份能力吧。 [w]
+@r
+翼再次犹豫了一下，不过这回很快便反应过来。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_3ddb99f0_jp"
+@濑尾 翼
+虽然我也不是很清楚…… [w]
+@vo storage="A-3_4dbca5b0_jp"
+@濑尾 翼
+但从小时候开始，我似乎就有着某种特别的力量。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_9da55e60_jp"
+@濑尾 翼
+试着努力驱使这份力量的话，我就能够无视重力的影响离开地面。 [w]
+@vo storage="A-3_71c843e0_jp"
+@濑尾 翼
+如果那一天运气好的话，或许还能够在空中自由移动。 [w]
+@vo storage="A-3_bb1bbbe0_jp"
+@濑尾 翼
+——就像是在空中翱翔一样。不过………… [w]
+@r
+她又观察了一下我的表情，随即露出一丝苦笑。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_3da1e030_jp"
+@濑尾 翼
+自从几年前以来，我就再也没有成功过一次了。 [w]
+@vo storage="A-3_a614d270_jp"
+@濑尾 翼
+虽然很不甘心，但无论怎么尝试，我好像都没办法控制那份力量了。 [w]
+@主角
+……就像刚才那样？ [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_sad" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_1a0ee520_jp"
+@濑尾 翼
+嗯。……就像刚才那样。 [w]
+@vo storage="A-3_7f0449e0_jp"
+@濑尾 翼
+有机会的时候，我会偷偷去练习如何控制这份能力。 [w]
+@vo storage="A-3_3e47a1d0_jp"
+@濑尾 翼
+我希望我有一天能够再一次像小时候那样，自由地飞行在空中。 [w]
+@vo storage="A-3_8dc84020_jp"
+@濑尾 翼
+但结果……学长你也看到了。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_smile" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@r
+少女再次露出笑容，不过那份笑容中明显缺少了应有的活力。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_46fb5d20_jp"
+@濑尾 翼
+这回不仅没成功，还把学长牵扯进来了，实在是不好意思了。 [w]
+@vo storage="A-3_9ac4a330_jp"
+@濑尾 翼
+……或许是时候，我该重新考虑我的梦想了。 [w]
+@r
+我的心中不禁为之一痛——不仅是因为眼前这名少女的发言，更是因为我自己的经历。 [w]
+@主角
+（……心。那时候的你，也这么想过吗？） [w]
+@主角
+（你当时也为这些事情而犹豫、发愁过，对吧？） [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_c29777d0_jp"
+@濑尾 翼
+情况就是这样。不知道学长听了觉得怎么样？ [w]
+@vo storage="A-3_920203c0_jp"
+@濑尾 翼
+如果学长不相信的话也没关系，就请把我说的话忘了吧。 [w]
+@vo storage="A-3_de9d9350_jp"
+@濑尾 翼
+就当是做了个奇怪的梦，明天醒来之后便—— [w]
+@r
+一股强烈的、混杂着种种感情的使命感突然涌入我的胸膛，使我无法继续保持沉默。 [w]
+@playse storage="touch_shoulder"
+@主角
+翼，听我说。 [w]
+@r
+我不由自主的加重了语气，双手搭上了少女的双肩。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@stopse
+@r
+翼似乎被我的反应吓了一跳，再次露出了那副慌张的神色。 [w]
+@r
+但我已经没工夫在意那些了。现在，我有不得不传达的话语要说。 [w]
+@主角
+——我相信你。从头到尾，完完整整的相信你。 [w]
+@主角
+虽然一般人看来，飞行魔法什么的可能会很可笑——但是这都无关紧要。 [w]
+@主角
+我亲眼见证了你浮在空中的模样。并且好巧不巧地接住了坠落的你。 [w]
+@主角
+如今，你漂浮在空中的身影仍然烙印在我的记忆中。我的双臂仍然在隐隐作痛。这些都是你的魔法的最直接的证据。 [w]
+@主角
+想要我忽视这一切来否认你的能力——这是不可能的。 [w]
+@r
+少女似乎被我的气势吓到了，只是看着我不敢作声。 [w]
+@r
+我也察觉到我的行为有些过于激动，只好放开少女，尴尬的清了清嗓子。 [w]
+@主角
+总而言之，我相信你的魔法，相信你的这份异于常人的能力。 [w]
+@主角
+也请你不要因为我的原因，就开始考虑放弃自己的能力。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_9706ae00_jp"
+@濑尾 翼
+……嗯。谢谢学长。 [w]
+@r
+我们两人一时间相视无言。一种尴尬的氛围充斥在我们之间。 [w]
+@r
+最终，翼首先打破了沉默。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_93765530_jp"
+@濑尾 翼
+这么说来，之前还没来得及对学长道歉。 [w]
+@vo storage="A-3_1fff73a0_jp"
+@濑尾 翼
+之前我没能控制好能力，从空中掉了下来，还不小心砸在了学长身上…… [w]
+@vo storage="A-3_dfe12bb0_jp"
+@濑尾 翼
+真的是，对不起学长了。 [w]
+@主角
+没关系没关系，你没受伤就好。 [w]
+@主角
+幸好你体重比较轻，我其实也没怎么被砸到。 [w]
+@主角
+不过，你之后还打算这样一个人练习吗？ [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_1e6fcb20_jp"
+@濑尾 翼
+……嗯。 [w]
+@vo storage="A-3_aa4cac20_jp"
+@濑尾 翼
+既然学长都说了不要放弃，那我打算再坚持一阵子。 [w]
+@主角
+……那这样吧。 [w]
+@r
+我闭上眼睛，在心中默默做出了牺牲我平静日常的觉悟。 [w]
+@主角
+你有听说过一位叫十文字雪绘的学姐吗？ [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_f836ab30_jp"
+@濑尾 翼
+十文字……雪绘吗？ [w]
+@vo storage="A-3_c1d71310_jp"
+@濑尾 翼
+抱歉，我好像没什么印象…… [w]
+@主角
+没关系，没有印象也无所谓。不如说你不认识反而更好。 [w]
+@主角
+这位学姐对魔法，异能，通灵术这些杂七杂八的知识有着很深的了解，人送外号芳甲魔女。 [w]
+@主角
+我想是她的话或许对你的能力有所了解，也或许能解决你无法控制飞行能力的问题。 [w]
+@主角
+——怎么样？不知道你有没有兴趣？愿不愿意见见她？ [w]
+@r
+翼先是露出一副困惑的眼神，但这份眼神很快转为坚定。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_4d10a0f0_jp"
+@濑尾 翼
+嗯，我想见见这位“魔女”学姐，听听她的建议。 [w]
+@vo storage="A-3_011bad00_jp"
+@濑尾 翼
+只是希望这位学姐不要是个怪人就好。 [w]
+@主角
+那你可得小心了——这位魔女可是个彻头彻尾的怪人。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@r
+看到翼又开始不安起来，我连忙补了一句。 [w]
+@主角
+别担心，学姐虽然是个怪人，但却不是个坏人。 [w]
+@主角
+而且她对于学弟学妹们还是很友好的——你见了面就知道了。 [w]
+@vo storage="A-3_97440a80_jp"
+@濑尾 翼
+好，好的。 [w]
+@主角
+那我们就明天中午一点，在下沉广场那里见面，如何？ [w]
+@主角
+到时候我带你去见那位学姐。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_494feed0_jp"
+@濑尾 翼
+嗯，没问题。 [w]
+@主角
+那就这样约好了。 [w]
+@playse storage="rub_cloth_2"
+@r
+我低头看了下手机，时间已经接近凌晨一点半了。翼也低头确认了下时间，随即抬头看向我。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@stopse
+@vo storage="A-3_68a3b270_jp"
+@濑尾 翼
+呃，那个，学长—— [w]
+@主角
+时间也不早了，你也赶快回去吧。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_smile" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_d56d3080_jp"
+@濑尾 翼
+嗯，好的。那我今天就先回去了。 [w]
+@vo storage="A-3_499058e0_jp"
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_1_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@濑尾 翼
+今天真是对不住学长了，不小心把学长卷了进来，还害的学长为了我而受伤—— [w]
+@主角
+没事没事，都说了我几乎没怎么受伤了。 [w]
+@主角
+你也不用太在意了，赶紧回去吧。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="290" storage="tsubasa_3_2_smile" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-3_7cff8d60_jp"
+@濑尾 翼
+那学长，我们就明天见了。 [w]
+@playse storage="step_one_sneak_short"
+@主角
+嗯，明天见。 [w]
+@backlay
+@freeimage layer="0" page="back"
+@trans method="crossfade" time="500"
+@wt
+@stopse
+@wait time="800"
+@playse storage="sigh_male_1"
+@r
+我目送着少女快步离开的背影，长叹了一口气。 [w]
+@r
+……距离我上一次这样想要从别人身上得到些什么，已经过去了多久？ [w]
+@r
+……距离我上一次这样想要给予别人些什么，已经过去了多久？ [w]
+@r
+一切的一切，或许都在心离开的那个夏天，被永远的改变了。 [w]
+@stopse
+@r
+虽然我先前情急之下说了漂亮的场面话，但我相信她的“魔法”原因远不止那么简单。 [w]
+@r
+我之所以相信她的能力——是因为我曾亲眼见证过心的能力。 [w]
+@r
+那记忆中飞翔于天空中的身影，如今竟有几分与眼前娇小少女相重叠。 [w]
+@r
+（……心。我这回不会犯错了，对吧？） [w]
+@fadeoutbgm time="600"
+@jump storage="A-4.ks"

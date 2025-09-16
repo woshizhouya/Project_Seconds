@@ -1,0 +1,1559 @@
+*start|A-4
+@dia
+@history output="true"
+;隐藏对话框
+@hidemes
+;切黑屏
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@freeimage layer="0" page="back"
+@freeimage layer="1" page="back"
+@trans method="crossfade" time="500"
+@wt
+;转场场景音效
+@backlay
+@image layer="stage" page="back" storage="a3_tsubasa_fly_frown" visible="true"
+@trans method="crossfade" time="500"
+@wt
+@playse storage="transition_1"
+@ws canskip=true
+;标题语音切黑屏
+@playse storage="title_title-tubasa_add_jp"
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@trans method="crossfade" time="500"
+@wt
+;显示对话框
+@ws canskip=true
+@showmes
+@fadeinbgm storage="summer_insect_4_bgm" time="1200"
+@backlay
+@image layer="stage" page="back" storage="classroom_empty" visible="true"
+@trans method="crossfade" time="700"
+@wt
+@r
+早晨的阳光透过教室的窗户直直朝我的眼睛扑过来，那光芒中蕴含着一天开始的朝气和活力，对我来说实在太过刺眼。 [w]
+@r
+窗外传来与日俱增的蝉鸣声，似乎在宣示着今年的夏日交响曲已经从悠闲的行板转为了奏鸣曲式的快板。 [w]
+@主角
+(什么时候才能到我最爱的谐谑曲部分啊？) [w]
+@r
+我用还没完全清醒的大脑有一搭没一搭地想着。 [w]
+@r
+台上的教授的语气依旧如蒂卡波湖般毫无波澜，声音到了后排已经几乎被蝉鸣所淹没，听得我更是昏昏欲睡。 [w]
+@fadeoutbgm time="600"
+@主角
+(看到了那个之后，谁能睡得好觉啊？) [w]
+@fadeinbgm time="600" storage="hero"
+@r
+昨天夜半时分在绿园看到的那个身影在我脑海里不住地萦绕，像个恼人的蚊子一样挥之不去。 [w]
+@主角
+(濑尾翼...今天中午跟她约好了去找学姐，到时候看看她是怎么说的吧。毕竟这方面她是专业的。) [w]
+@r
+我想到社团里随处可见的大部头古书，不由得苦笑了一声。 [w]
+@主角
+(没想到学姐那些东西除了在用在我身上，还有别的用武之地啊。) [w]
+@主角
+(不过，濑尾翼吗......那个身影，还真像啊......) [w]
+@r
+我想起了记忆中的那个爱穿白裙子的身影，若是她到了这个年纪，一定也会是这样亭亭玉立吧。 [w]
+@r
+我一边在心中胡乱的想着，一边用歪歪扭扭的字半自动地抄着笔记。 [w]
+@主角
+(话说今天没有人了啊......也算终于清静了。) [w]
+@r
+我看向身边空荡的座位。那蓝色的座椅仿佛我的多年老友，处变不惊地回看过来。 [w]
+@r
+我的目光扫过教室，无意识地寻找着那个身影。 [w]
+@r
+找到了，在教室的第二排最右边，一个沉静的背影在奋笔疾书。 [w]
+@主角
+(不对，我找她干什么？) [w]
+@主角
+(昨天不过是个巧合，我在这里胡思乱想些什么！) [w]
+@r
+我对自己不切实际的幻想感到惊讶。 [w]
+@主角
+(不过昨天她最后说的那句话是怎么回事，她怎么知道濑尾会在那里？) [w]
+@主角
+(我得找个机会弄清楚。) [w]
+@r
+我看着夏目的背影，在心里决定等处理完濑尾的事情就去找她问个清楚。 [w]
+@r
+这时，我突然发现她的脑袋在缓慢地前后摆动，每次向前倾到一定程度就像意识到了什么一样向后回正坐好。 [w]
+@主角
+(该不会，她也没睡好吧...) [w]
+@主角
+(不过，那个夏目静音也会在课堂上困得打瞌睡啊。) [w]
+@主角
+(罢了，这跟我也没什么关系。) [w]
+@r
+我摇摇头，甩开关于夏目的思绪，将视线投向窗外那片一成不变的、高远的蓝天。 [w]
+@r
+教授的声音在耳边嗡嗡作响，PPT上的公式像密集的蚁群爬行，是的，与昨天别无二致。 [w]
+@r
+但是，我却感觉到一丝微妙的不同，如同下雨前空气中浮动着的微弱气味。 [w]
+@主角
+(唉，看到了那种东西之后，我就无论如何也回不到之前了吧......) [w]
+@r
+是的，无论如何假装，我已经回不到之前的日常了。 [w]
+@r
+我自以为坚不可摧的伪装在真正的奇迹面前是那么脆弱。 [w]
+@r
+那就像是时代的变迁，月下的潮汐，我无可奈何，只得接受这一事实。 [w]
+@r
+而我就像是逃避着月亮假装人类的狼人，在昨晚的绿园中偶然看到了满月。 [w]
+@r
+即使想要逃避，也注定悲哀地被那轮满月所吸引。 [w]
+@r
+心中沉睡的执念一旦被唤醒，就无法轻易消逝。 [w]
+@fadeoutbgm time="600"
+@playse storage="ringtone_school_short"
+@r
+下课铃适时响起，我将东西装入书包，混入到下课的人流中。 [w]
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@trans method="universal" rule="00" time="700" vague="32"
+@wt
+@wait time="500"
+@backlay
+@image layer="stage" page="back" storage="classroom_corridor" visible="true"
+@freeimage layer="0" page="back"
+@trans method="universal" rule="00" time="700" vague="32"
+@wt
+@stopse
+@fadeinbgm storage="thecrowd_bgm" time="600"
+@r
+走廊里挤满了熙熙攘攘的人群，大家一窝蜂地往教学楼出口涌去。 [w]
+@r
+在这里，我不需要思考该走向何方，只要顺从人群的方向即可。 [w]
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@trans method="universal" rule="00" time="700" vague="32"
+@wt
+@wait time="500"
+@backlay
+@image layer="stage" page="back" storage="campus_road" visible="true"
+@freeimage layer="0" page="back"
+@trans method="universal" rule="00" time="700" vague="32"
+@wt
+@r
+我任由人流裹挟着走向食堂，在经常光顾的窗口点了一份简单的盖饭，三下五除二把盘子清空，然后放到回收处，走出食堂。 [w]
+@r
+一切过程行云流水，我闭着眼睛都能完成。 [w]
+@r
+就是饭菜的口味我却一点也记不起来了。 [w]
+@r
+倒不是说我记忆力差，只是那饭菜实在平淡到毫无记忆点可言。 [w]
+@r
+那盖饭无论怎么说都称不上好吃，但我还是常常光顾这个窗口，无非是这里很少有人排队，价钱还算实惠的缘故。 [w]
+@r
+我来到这里也并非为了追寻什么美食，只不过是为了填饱肚子罢了。 [w]
+@主角
+(这算什么啊...) [w]
+@fadeoutbgm time="600"
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@trans method="crossfade" time="700"
+@wt
+@wait time="500"
+@backlay
+@image layer="stage" page="back" storage="north_square" visible="true"
+@trans method="crossfade" time="700"
+@wt
+@fadeinbgm time="200" storage="tubasa"
+@r
+我摇了摇头，走到阳光下的下沉广场上，在约定的地方，一位粉色头发的少女已经站在那里等候了。 [w]
+@r
+看到我向她走来，她笑着朝我挥了挥手。 [w]
+@主角
+抱歉，等很久了吧。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_4_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_d74def30_jp"
+@濑尾 翼
+没有没有，我也是刚到没一会。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_f22a0f20_jp"
+@濑尾 翼
+学长是刚在食堂吃完饭吗？ [w]
+@r
+她看向我身后的食堂。 [w]
+@主角
+对，随便吃了一顿。你吃中午饭了吗？ [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_4_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_8039ede0_jp"
+@濑尾 翼
+啊，吃了，不过我没什么食欲，就吃了两个便利店的饭团。 [w]
+@r
+她有些困扰地笑了笑。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_4_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_535baa70_jp"
+@濑尾 翼
+所以学长你昨晚说的，能解决我的问题的人在哪里啊？ [w]
+@r
+濑尾向我身后看去，可是一个人也没看到。 [w]
+@主角
+哦，你跟我来吧，那个人在社团活动室，她不太爱走动。 [w]
+@r
+看到她还有些犹豫，我又补充了一句。 [w]
+@主角
+没事的，她人虽然比较恶趣味，但总的来说还是很地道的，不是什么坏人。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_b9dc5d50_jp"
+@濑尾 翼
+嗯...我相信学长。 [w]
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@freeimage layer="0" page="back"
+@trans method="universal" rule="00" time="700" vague="32"
+@wt
+@wait time="500"
+@backlay
+@image layer="stage" page="back" storage="campus_road" visible="true"
+@trans method="universal" rule="00" time="700" vague="32"
+@wt
+@playse storage="step_two_slow_stone" loop="true"
+@r
+于是我带着她走向位于教学楼一角的社团活动室。 [w]
+@r
+在我的身后，濑尾心事重重地走着，显然还是有些怀疑。 [w]
+@主角
+不用担心，那个人是这方面的专家，我敢肯定在这方面的知识量上恐怕世界上没几个人能超过她。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_1_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_0f686900_jp"
+@濑尾 翼
+哎，那个人这么厉害吗？还有学长你刚才提到社团活动室，是哪个社团的活动室啊？ [w]
+@主角
+等一会到了你就知道了。 [w]
+@r
+我故意卖了个关子，好让她不再一直陷在自己那些消极的想法里。 [w]
+@r
+果然，她开始露出好奇的神色了。 [w]
+@主角
+(希望学姐能给她解决问题吧，不过这种事如果学姐也解决不了的话估计也没人能了。) [w]
+@stopse
+@playse storage="door_open_normal"
+@r
+我一边在心里祈祷，一边推开教学楼的门。 [w]
+@stopse
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@freeimage layer="0" page="back"
+@trans method="universal" rule="00" time="700" vague="32"
+@wt
+@wait time="500"
+@backlay
+@image layer="stage" page="back" storage="classroom_corridor" visible="true"
+@trans method="universal" rule="00" time="700" vague="32"
+@wt
+@playse storage="step_two_slow_stone" loop="true"
+@主角
+(话说回来，我为什么对她的事情这么上心呢？) [w]
+@主角
+(平常我可不是什么乐于助人的人，不过她好像有些特殊，让我有种怎么都不能放着不管的感觉...) [w]
+@r
+我这么想着，带着濑尾来到了社团活动室外的走廊， [w]
+@r
+这里是一个僻静的角落，走廊里只有我们两个的脚步声回响着。 [w]
+@stopse
+@fadeoutbgm time="600"
+@r
+这时，我突然感到背后的一股视线。我急忙转头，却发现身后只有濑尾，而那种被人注视的感觉也消失了。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_3_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_80a56de0_jp"
+@濑尾 翼
+学长，怎么了？ [w]
+@主角
+没什么，不用在意。 [w]
+@backlay
+@freeimage page="back" layer="0"
+@trans time="500" method="crossfade"
+@wt
+@主角
+(刚才是我自己在疑神疑鬼吗......) [w]
+@playse storage="knock_door_light"
+@r
+回过神来，我已经来到了活动室门前。我轻敲了两下门，然后推开门走了进去。 [w]
+@stopse
+@playse storage="door_open_zhiya_short"
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@freeimage layer="0" page="back"
+@trans method="universal" rule="00" time="700" vague="32"
+@wt
+@wait time="500"
+@fadeinbgm time="200" storage="normal"
+@backlay
+@image layer="stage" page="back" storage="activity_room" visible="true"
+@trans method="universal" rule="00" time="700" vague="32"
+@wt
+@r
+木门的连接处依旧吱呀作响，在我的身后，濑尾正看着门上那个小木牌出神。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_1_surprised" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@stopse
+@vo storage="A-4_462ee440_jp"
+@濑尾 翼
+魔法...研究部？ [w]
+@r
+学姐还是一如既往地坐在自己的座位上看书。听到了敲门声后她有些疑惑地抬眼瞥过来，目光扫过我，然后落在我身后的濑尾翼身上。 [w]
+@r
+那双湛蓝的眼眸瞬间睁大了，像发现了什么稀世珍宝，先是有些困惑，而后做出一副懂了什么的样子，邪恶地微笑着。 [w]
+@playse storage="book_close_2"
+@r
+她猛地合上书，那本大部头发出一声厚重的闷响。 [w]
+;Tachie segment start
+@backlay
+@freeimage page="back" layer="0"
+@image left="512" page="back" layer="1" top="190" storage="yukie_1_3_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@stopse
+@vo storage="A-4_755f4b30_jp"
+@十文字 雪绘
+学弟！这……这位可爱的后辈是？ [w]
+@backlay
+@image left="512" page="back" layer="1" top="190" storage="yukie_1_1_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_052bfcf0_jp"
+@十文字 雪绘
+难道……难道是终于被我们社团的魅力感召，前来入部的新鲜血液吗？！ [w]
+@r
+她身体前倾，露出看到了猎物的猛兽一般的眼神，狠狠盯着我身后的濑尾。 [w]
+@主角
+学姐，她不是来入部的... [w]
+@backlay
+@image left="512" page="back" layer="1" top="190" storage="yukie_1_3_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_8ca66010_jp"
+@十文字 雪绘
+哦？难道说...学弟，你挺有两下子的嘛！什么时候交到这么漂亮的小女朋友了？ [w]
+@r
+她的眼神在我和濑尾身上不住地游移，笑容愈发深了。 [w]
+@r
+濑尾没见过学姐这架势，有些害怕地缩在我的背后。 [w]
+@主角
+你在说什么啊？这是一年级的濑尾翼，人家是来咨询问题的。 [w]
+@r
+我伸手护住濑尾，有些无语地告诉了学姐她的来意。 [w]
+@主角
+亏我还跟人家说学姐你不是什么坏人，你这个样子都快把人家吓跑了！ [w]
+@backlay
+@freeimage page="back" layer="0"
+@image left="512" page="back" layer="1" top="190" storage="yukie_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_bb779c00_jp"
+@十文字 雪绘
+哎呀，我这不是好长时间没看到有新人来这里了嘛，更何况还是个这么漂亮的美少女。 [w]
+@backlay
+@image left="512" page="back" layer="1" top="190" storage="yukie_1_1_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_d1a80db0_jp"
+@十文字 雪绘
+再说了，我这不也是关心一下你的人生大计吗？ [w]
+@r
+学姐歪过头去，瘪起嘴，一副“你不懂我的苦心”的样子。 [w]
+@r
+这时，进屋之后就一直缩在我身后的濑尾说话了。 [w]
+@backlay
+@freeimage layer="1" page="back"
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_4_sad" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_29be9a90_jp"
+@濑尾 翼
+请问...你就是那个传说中魔法研究部的...十文字雪绘学姐吗？ [w]
+@r
+她的声音很小，还带着些颤抖，显然是被学姐刚才的气势吓坏了。 [w]
+@backlay
+@freeimage layer="0" page="back"
+@image left="512" page="back" layer="1" top="190" storage="yukie_1_3_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_563dda70_jp"
+@十文字 雪绘
+哦？我什么时候成为传说了？不过...就是在下！我会竭尽所能帮您解决问题的，有什么问题尽管大胆说吧！ [w]
+@r
+被称为传说的学姐显然很受用，她挺起胸膛，直接向濑尾夸下海口。 [w]
+@r
+听到濑尾说知道学姐，我倒是有点惊讶。 [w]
+@主角
+原来你认识学姐吗？ [w]
+@backlay
+@freeimage layer="1" page="back"
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_2bc9a760_jp"
+@濑尾 翼
+也算不上认识，只是听说过在一个叫什么魔法研究部的奇怪社团里有一位神秘的学姐。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_4_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_0aca0d70_jp"
+@濑尾 翼
+听其他人说她能帮人解决所有问题，好像还帮助校足球队拿了全国大赛的冠军。 [w]
+@backlay
+@freeimage layer="0" page="back"
+@image left="512" page="back" layer="1" top="190" storage="yukie_1_3_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_73d0c910_jp"
+@十文字 雪绘
+听听，我们也是闯出名声来了嘛！就冲你是我的粉丝，你有什么问题尽管说，包在我身上！ [w]
+@主角
+学姐你先等等，人家什么时候说是你的粉丝了？再说了，这位的情况有些...特殊... [w]
+@backlay
+@image left="512" page="back" layer="1" top="190" storage="yukie_1_2_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_66c01380_jp"
+@十文字 雪绘
+哦？特殊的问题？难道说是......恋爱咨询？我最擅长这个了！ [w]
+@r
+我忍不住扶额叹息，她怎么又开始了。 [w]
+@主角
+唉，还是让濑尾自己跟你说吧。 [w]
+@r
+我示意濑尾上前来。她怯生生地走上前来，看来还是没有习惯学姐的节奏。 [w]
+@move layer="1" path="(924, 190, 255)" time="200"
+@wm
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_1_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_d990c680_jp"
+@濑尾 翼
+学姐你好，我是濑尾翼，我想...我想... [w]
+@r
+我用眼神鼓励她，她也深吸了一口气，像是在给自己鼓劲，然后她闭起眼，攥着手，大声说出了自己的愿望。 [w]
+@fadeoutbgm time="600"
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_78624020_jp"
+@濑尾 翼
+我想知道怎样才能飞行！ [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_1_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@r
+听了这句话，饶是见多识广的学姐也不禁吓了一跳，刚才嘻嘻哈哈的表情也一瞬间收了起来。 [w]
+@r
+我享受着学姐罕见的惊讶表情，忍不住窃笑起来。 [w]
+@fadeinbgm time="600" storage="thecrowd_bgm"
+@r
+然而这个表情只持续了一瞬间，短暂的惊讶之后，学姐迅速回过神来，那眼神仿佛俯瞰着猎物的猎鹰般凌厉，我知道，她开始认真了。 [w]
+@vo storage="A-4_0811d3c0_jp"
+@十文字 雪绘
+你说的飞行...是怎么回事？ [w]
+@r
+学姐仿佛变了一个人一样，语气也变得清冷起来，只有那双深邃的眼睛深处流露出一丝不易察觉的狂热。 [w]
+@r
+这才是她的真面目啊。我在心里暗想。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_4_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_4a864740_jp"
+@濑尾 翼
+怎么说呢...是这样的，说来或许很匪夷所思，但是我其实...不对，应该说是原本会飞。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_2_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_1329eb30_jp"
+@十文字 雪绘
+你说的飞行，是指什么样的飞行？ [w]
+@vo storage="A-4_0274e990_jp"
+@濑尾 翼
+就是那种不借助外力和其他设备的，单纯的随意飞行。 [w]
+@vo storage="A-4_846087d0_jp"
+@濑尾 翼
+学姐你知不知道蓝星公主？就是像那样的。 [w]
+@backlay
+@freeimage layer="0" page="back"
+@freeimage layer="1" page="back"
+@trans time="500" method="crossfade"
+@wt
+@r
+濑尾说的蓝星公主是一个好多年前的魔法少女类儿童向动画中的角色。 [w]
+@r
+她拥有着在空中随意飞行的力量，并借助这股力量从外星侵略者的手中无数次地拯救了地球。 [w]
+@r
+在听到这种荒唐的话之后学姐却还是不为所动，催促濑尾继续说下去。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_2_thinking" visible="true"
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_4_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_6c903990_jp"
+@十文字 雪绘
+我明白了...那你说的“原本”会飞是什么意思？ [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_3_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_007e6f50_jp"
+@濑尾 翼
+是这样的，我是在大约八岁的时候偶然觉醒了这个能力的。 [w]
+@vo storage="A-4_e56b72b0_jp"
+@濑尾 翼
+那天，我试着模仿蓝星公主，结果发现自己真的可以在空中随意飞行。 [w]
+@vo storage="A-4_37b6ecf0_jp"
+@濑尾 翼
+当时的我玩得忘乎所以，仿佛自己就是真正的蓝星公主一般。 [w]
+@vo storage="A-4_67f84cf0_jp"
+@濑尾 翼
+然而在这之后发生了一些事情，导致我大概有半年左右没有在尝试过飞行。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_3_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_8ba7f820_jp"
+@濑尾 翼
+之后我再尝试飞行，却发现自己无法随意地飞行了，最多也只能在离地面不远的空中悬浮一会... [w]
+@r
+这时，学姐举起手，打断了她的话。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_3_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_ef38ea20_jp"
+@十文字 雪绘
+好的，我大致明白了，还有几个细节要问一下。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_1_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_da39e7f0_jp"
+@濑尾 翼
+好，学姐你问。 [w]
+@r
+学姐沉着的态度显然让濑尾很是吃惊。 [w]
+@r
+在她眼里正常来说这里学姐就该怀疑她是不是有妄想症了。而学姐却像参加学术会议一样波澜不惊。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_1_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_6c000ea0_jp"
+@十文字 雪绘
+你的能力有没有什么特定的使用条件，或者说什么固定的咒语之类的。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_4_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_f1df7d60_jp"
+@濑尾 翼
+没有，我就是单纯地闭上眼祈祷自己能够飞起来就可以发动能力。 [w]
+@vo storage="A-4_20e89560_jp"
+@十文字 雪绘
+能力发动时有什么明显的现象吗？比如出现翅膀之类的。 [w]
+@vo storage="A-4_df5dcf70_jp"
+@濑尾 翼
+没有任何现象，单纯就是整个身体慢慢地悬浮起来。 [w]
+@vo storage="A-4_777bd570_jp"
+@十文字 雪绘
+使用能力后会感觉很累或者有其他症状吗？ [w]
+@vo storage="A-4_2e4a0b90_jp"
+@濑尾 翼
+会感觉很累，所以我的悬浮也持续不了多长时间，不过倒是没有什么别的症状。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_2_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_76354850_jp"
+@十文字 雪绘
+最后一个问题，你是怎么想到找学弟求助的，你们很熟吗？ [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_e1d13000_jp"
+@濑尾 翼
+不是，我是昨天晚上才认识的远山学长。 [w]
+@vo storage="A-4_13570d90_jp"
+@濑尾 翼
+那是晚上十二点多的时候，我在绿园偷偷练习飞行，结果被学长撞见了。 [w]
+@vo storage="A-4_f3e6f010_jp"
+@濑尾 翼
+学长答应我保密，我就告诉了他我能力的事情和我的困扰。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_4_surprised" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_10cb0230_jp"
+@濑尾 翼
+学长说他认识一个人可能会帮我解决这个问题，没想到居然是学姐。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_0c344bf0_jp"
+@十文字 雪绘
+好了好了，我已经知道问题所在了。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_1_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_86c5bd20_jp"
+@濑尾 翼
+学姐！您...真的能让我飞起来吗?! [w]
+@r
+濑尾听了这话像是抓住了救命稻草一般，激动得几乎要扑到桌前，声音里都带上了哭腔。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_c0f82420_jp"
+@十文字 雪绘
+别着急，先听我把话说完。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_2_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_9d8d5bc0_jp"
+@十文字 雪绘
+你的能力应该是一种叫做“伊卡洛斯之翼”的超能力，十分稀有，而且是伴随血脉传承的。 [w]
+@vo storage="A-4_4958dbf0_jp"
+@十文字 雪绘
+听了这个名字你们大概会想起那个有名的希腊神话吧，没错，来源就是那个。 [w]
+@r
+濑尾点了点头。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_4_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_3a76d5c0_jp"
+@濑尾 翼
+对，我听过这个故事。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_6fe423f0_jp"
+@十文字 雪绘
+你们听到的大概是这个版本吧：古希腊的传奇匠人代达罗斯为了逃离米诺斯国王的魔爪，与儿子伊卡洛斯一起用羽毛制作了翅膀，飞离了克里特岛的迷宫。 [w]
+@vo storage="A-4_4dc22ad0_jp"
+@十文字 雪绘
+但是儿子伊卡洛斯却飞得太高，由于过于接近太阳，他翅膀上用于黏合的蜂蜡融化了。 [w]
+@vo storage="A-4_f72b93d0_jp"
+@十文字 雪绘
+他就这样坠入了爱琴海，而他的故事也成为古希腊有名的悲剧。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_4_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_d8432520_jp"
+@濑尾 翼
+没错，我从小听的就是这个版本啊。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_2_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_9e47e5f0_jp"
+@十文字 雪绘
+实际上，这是人类史中第一次关于这个超能力的记载。 [w]
+@vo storage="A-4_f91b80d0_jp"
+@十文字 雪绘
+虽然关于这种能力的详细机制，比如它的能量来源、触发条件、具体极限等等，我也需要查阅更多资料才能确认…… [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_3_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_3b3d37c0_jp"
+@十文字 雪绘
+但在过去，确实有零星的记录记载着拥有这种天赋的人。他们能够像鸟儿一样在天空自由翱翔。 [w]
+@vo storage="A-4_247bba50_jp"
+@十文字 雪绘
+他们，就是天生的天空之子。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_4_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_8a81e310_jp"
+@濑尾 翼
+天空...之子...... [w]
+@r
+翼的嘴唇微微翕动，眼里满是对这个称号的向往。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_b47bcdf0_jp"
+@十文字 雪绘
+代达罗斯家族是个特例，罕见地接连出现了多个拥有这种能力的人。而伊卡洛斯的死也... [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_1_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_96f60bc0_jp"
+@濑尾 翼
+他的死怎么了，学姐你快说啊。 [w]
+@r
+濑尾一脸焦急，显然是等不及了。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_1_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_3d24dfc0_jp"
+@十文字 雪绘
+他的死也与这个能力息息相关，但具体有什么关联，我还要在找一找，我记忆里好像有一本罗马时期的书是专门研究伊卡洛斯之翼的... [w]
+@r
+学姐开始检索她如同卢浮宫一般庞大的记忆库，而一旁的濑尾在焦急地等待着她的下文。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_3_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_322eef50_jp"
+@濑尾 翼
+学姐，我知道我的能力是什么了，但是您还是没回答我怎么解决我的问题啊？ [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_3_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_281f23a0_jp"
+@十文字 雪绘
+这个嘛...是有条件的。 [w]
+@r
+学姐狡黠地眨了眨眼，身体微微前倾，又恢复了平时的状态。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_4_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_31405e30_jp"
+@濑尾 翼
+学姐！请您告诉我！无论什么条件我都愿意接受！ [w]
+@r
+濑尾显然已经不顾一切，那声音里透露出的狂热让我感到惊讶。原来她把这件事看得那么重吗？ [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_2_smile" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@r
+一旁地学姐确实不慌不忙，看到猎物上钩的她露出一个意味深长的微笑，那笑容让人背后一凉。 [w]
+@fadeoutbgm time="600"
+@vo storage="A-4_b737c6c0_jp"
+@十文字 雪绘
+条件嘛...... [w]
+@playse storage="announce_1"
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_e0a624b0_jp"
+@十文字 雪绘
+就是你要加入我们魔法研究部！ [w]
+@fadeinbgm storage="normal" time="600"
+@r
+学姐说出这句话后便不再掩饰她那诡计得逞的笑容。而濑尾听了这句话后却一脸茫然。 [w]
+@stopse
+@backlay
+@freeimage page="back" layer="1"
+@freeimage page="back" layer="0"
+@trans time="500" method="crossfade"
+@wt
+@r
+看到学姐的这副嘴脸，我有点坐不住了。 [w]
+@主角
+学姐你差不多得了，我们帮人家解决问题什么时候还带条件了？ [w]
+@r
+濑尾却打断了刚要回嘴的学姐，说出了令我惊掉下巴的回答。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_4c3e7060_jp"
+@濑尾 翼
+加入这个社团吗？嗯，我愿意，正好我还没有加社团呢。 [w]
+@主角
+濑尾，你真的想好了吗？这可是魔法研究部啊，正常人不都应该避而远之的吗？ [w]
+@r
+我环顾四周，陈旧的古书，卷轴和奇形怪状的实验仪器到处堆叠着，怎么看都不像是个正常社团该有的样子。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_3_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_bef9efb0_jp"
+@濑尾 翼
+可是，我看学长学姐都挺正常的啊？额...可能学姐是有那么一点奇怪。但是大家都是好人吧！ [w]
+@vo storage="A-4_6ca36c70_jp"
+@濑尾 翼
+要不然，也不会那么热情地主动帮我，现在还邀请我入部... [w]
+@主角
+那是因为...... [w]
+@r
+我说了一半，又硬生生地把话吞了下去。 [w]
+@r
+怎么办，总不能对她说我帮助她的原因仅仅是因为她让我想起了那个身影的缘故吧？ [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_4_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_0b9f7790_jp"
+@濑尾 翼
+学长，你怎么了？ [w]
+@主角
+没什么，总之，你可以不用接受的，学姐还是会帮助你的，对吧？ [w]
+@r
+我向学姐猛使眼色，可她却嘟着嘴转过头去，装作没看见的样子。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_be660590_jp"
+@濑尾 翼
+没关系的，我已经决定要加入了。 [w]
+@r
+濑尾摇了摇头，脸上带着沉静的微笑。 [w]
+@vo storage="A-4_10d4fc60_jp"
+@濑尾 翼
+更何况我觉得这个条件并不过分，我预想的条件可是比这个过分得多的。 [w]
+@r
+她到底预想了些什么条件啊？我也不敢问，只能在心中默默吐槽。 [w]
+@move time="200" path="(100, 240, 255)" layer="0"
+@wm
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_3_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_5d306e60_jp"
+@十文字 雪绘
+那么，没有异议了吧。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_873987b0_jp"
+@十文字 雪绘
+我现在宣布，从今天开始，魔法研究部将迎来第三位部员，她的名字就是—— [w]
+@playse storage="clap_short"
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_71913810_jp"
+@十文字 雪绘
+——濑尾翼！来，鼓掌，欢迎小翼加入！ [w]
+@r
+学姐带着胜利的微笑高声宣布了濑尾的加入，然后自顾自地鼓起了掌。 [w]
+@stopse
+@playse storage="clap_onehit"
+@r
+一旁的濑尾也被她带动，轻轻地拍了拍手。 [w]
+@stopse
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_f5876f70_jp"
+@十文字 雪绘
+那么现在，我就告诉你如何解决你的问题。 [w]
+@r
+听到这句话，一旁的濑尾瞪大了眼睛，身体不自觉地前倾，生怕漏听一个字。 [w]
+@backlay
+@freeimage page="back" layer="0"
+@image left="512" page="back" layer="1" top="190" storage="yukie_1_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_590d2260_jp"
+@十文字 雪绘
+那就是——你根本就没有问题！ [w]
+@r
+这回，不仅是濑尾，连我也吃了一惊。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_2_calm" visible="true"
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_4_sad" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_b1680280_jp"
+@濑尾 翼
+不可能！如果我没有问题的话为什么不能再飞起来？难道说，这个能力是一次性的吗？ [w]
+@r
+濑尾明显着急了，她激动得辩解着，粉色的长发在身后飞舞。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_6df0fe70_jp"
+@十文字 雪绘
+你先别急，我刚才那句话的意思是，你其实现在就可以飞行，你的能力没有任何功能上的问题。 [w]
+@pausebgm
+@playse storage="se_doubt"
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_1_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_b1a91a60_jp"
+@濑尾 翼
+那学姐，你的意思是？ [w]
+@stopse
+@resumebgm
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_625e4ec0_jp"
+@十文字 雪绘
+没错，是在这之外的因素在阻碍着你飞起来，似乎有什么东西在阻碍着这份能力的完全释放。 [w]
+@vo storage="A-4_655baa90_jp"
+@十文字 雪绘
+就像……给引擎加了限制器，或者……给翅膀套上了无形的枷锁。 [w]
+@vo storage="A-4_024da260_jp"
+@十文字 雪绘
+至于具体的因素，我心中已经大致有了名目，不过还需要你配合进行进一步的调查... [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_4_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_3ea1f580_jp"
+@濑尾 翼
+没问题，无论是什么调查我都可以！ [w]
+@r
+濑尾在这方面还真是干劲满满。 [w]
+@backlay
+@freeimage page="back" layer="0"
+@image left="512" page="back" layer="1" top="190" storage="yukie_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_784fb2c0_jp"
+@十文字 雪绘
+好，那就明天下午到活动室集合，大家一起商议一下进一步的计划。解散！ [w]
+@fadeoutbgm time="600"
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_1_calm" visible="true"
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_3_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_7b55c8d0_jp"
+@濑尾 翼
+学姐，等一下，我还有个问题。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_1_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_033cf690_jp"
+@fadeinbgm storage="thecrowd_bgm" time="600"
+@十文字 雪绘
+哦？说来听听。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_3_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_03d39360_jp"
+@濑尾 翼
+学姐为什么会知道这么多关于超能力的事情呢？ [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@fadeinbgm time="600" storage="thecrowd_bgm"
+@vo storage="A-4_93da1c70_jp"
+@十文字 雪绘
+很简单，你看也看出来了吧，我是个神秘学狂热爱好者啊。 [w]
+@r
+学姐装作轻松地耸了耸肩，而我则是在一旁默默地注视她的一举一动。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_1_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_f6730630_jp"
+@濑尾 翼
+如果只是个爱好者的话，看到书里描述的东西真实存在的话多少会有些吃惊的吧。 [w]
+@vo storage="A-4_67e858c0_jp"
+@濑尾 翼
+可我看学姐你很快就接受了这个事实，简直就像...真正在现实中见过一样...或者... [w]
+@r
+我看向学姐，只见她用食指抵住太阳穴，苦涩地叹了口气。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_1_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_da8704f0_jp"
+@十文字 雪绘
+果然，能力者就是麻烦啊... [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_e14cd480_jp"
+@十文字 雪绘
+好吧，既然说到这个份上了，我也不瞒着你了。 [w]
+@vo storage="A-4_fc52c650_jp"
+@十文字 雪绘
+其实...我也是能力者，这件事远山君也知道。 [w]
+@backlay
+@freeimage layer="1" page="back"
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_1_surprised" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_0f4cf560_jp"
+@濑尾 翼
+诶？ [w]
+@r
+翼倒吸一口气，用手掩住嘴，用询问的目光看向我。 [w]
+@主角
+是这样的，学姐拥有名为“阿卡夏记录者”的能力，也就是俗称的超忆症，凡是她看过的东西她就不会忘记。 [w]
+@主角
+但是这个能力也有一个显而易见的缺点。 [w]
+@主角
+就是——她无法忘记。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_3_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_b4d75dd0_jp"
+@濑尾 翼
+那岂不是... [w]
+@r
+我看向学姐，她一反往常地低着头不说话。绸缎般的黑色长发让我看不清她的表情。 [w]
+@主角
+对，正常人都会下意识选择遗忘的痛苦的记忆，她却永远也忘不了，而且记忆还远比普通人更加的鲜明。 [w]
+@主角
+而且，人的大脑对记忆是有一定的容量的，正常来说人还没等触碰到那个界限就会因为身体机能的下降而死亡了。 [w]
+@主角
+但是，因为这个能力，雪绘姐无法遗忘，而且她的记忆量远比正常人要多。这是因为她不会遗忘瞬时记忆。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_1_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_496339c0_jp"
+@濑尾 翼
+瞬时记忆？ [w]
+@主角
+是的，打个比方，手机收到的短信验证码，逛街时浏览的一件件商品，这些东西你都只不过是扫一眼，不出十秒就会忘却了，这就是瞬时记忆。 [w]
+@主角
+而雪绘姐不会忘记这些，所以这些“垃圾”信息会一直在她的脑海里留存。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_3_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_0aa70580_jp"
+@濑尾 翼
+既然有这种事，学姐为什么还要看这么多书啊，这不是...... [w]
+@backlay
+@freeimage page="back" layer="0"
+@image left="512" page="back" layer="1" top="190" storage="yukie_1_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_fdaa68b0_jp"
+@十文字 雪绘
+这不是跟找死没两样吗？ [w]
+@r
+学姐清冷的声音突然响起，我转过头看向她。 [w]
+@r
+只见她已经抬起了头，平静地看向濑尾，如天空般湛蓝的眼眸中充满了决绝。 [w]
+@backlay
+@freeimage page="back" layer="1"
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_1_worried" visible="true"
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_07443860_jp"
+@十文字 雪绘
+是的，我也可以装作正常人，什么也不去想，静静地等待死亡。大不了就装作瞎子，把眼睛蒙上总行了吧。 [w]
+@vo storage="A-4_7de908b0_jp"
+@十文字 雪绘
+可是，我不要这样的人生。既然上天把奇迹赐予了我，我就要穷尽一生去追寻它的脚步。 [w]
+@vo storage="A-4_bb3cc4f0_jp"
+@十文字 雪绘
+即使是死亡也无所谓，反正人总是要死的，但我不想还没来得及看清奇迹的真面目就过完这一生。 [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_d1554c60_jp"
+@十文字 雪绘
+我们都是注定被奇迹吸引的悲哀的人，你的话，应该可以理解吧。 [w]
+@r
+学姐向濑尾伸出了手，就像曾经对我做过的那样。 [w]
+@r
+濑尾马上用双手将那只手仅仅包裹住，事情显然过于出乎意料，她显得手足无措起来。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_4_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_0b7ef9b0_jp"
+@濑尾 翼
+学姐...我没想到学姐居然承受着这种...对不起... [w]
+@backlay
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_939bf860_jp"
+@十文字 雪绘
+小翼你道什么歉啊，反正你也入部了，这件事你早晚也会知道的。 [w]
+@r
+学姐带着释然的微笑看向濑尾，那个微笑十分纤细，却又无比的强大。 [w]
+@r
+我在一边看着两位美少女握着手，心中似乎有什么被触动了。 [w]
+@主角
+对了，濑尾，我也有个问题想要问你。 [w]
+@backlay
+@freeimage page="back" layer="1"
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_dedc1160_jp"
+@濑尾 翼
+诶？学长请说。 [w]
+@r
+濑尾显然没有料到我还有问题，瞪大了红宝石般的双眼。 [w]
+@主角
+学姐是为了追寻奇迹，那你对飞行这么执着又是为什么呢？ [w]
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_3_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_34a20c40_jp"
+@濑尾 翼
+嗯...大概是，为了实现我小时候的一个愿望吧。 [w]
+@r
+濑尾沉吟思索了一会，给出了一个这样不清不楚的答案。 [w]
+@r
+学姐见状也不便多问，直接宣布了散会。 [w]
+@fadeoutbgm time="600"
+@backlay
+@freeimage page="back" layer="0"
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_3_thinking" visible="true"
+@image left="924" page="back" layer="1" top="190" storage="yukie_1_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_3a09d950_jp"
+@十文字 雪绘
+好了好了，问得都差不多了，可以散会了吧。明天准时集合啊。 [w]
+@backlay
+@image left="100" page="back" layer="0" top="240" storage="tsubasa_1_1_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_eca80bb0_jp"
+@濑尾 翼
+知道了~ [w]
+@fadeinbgm storage="thecrowd_bgm"
+@backlay
+@freeimage page="back" layer="0"
+@image left="512" page="back" layer="1" top="190" storage="yukie_1_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_a510f100_jp"
+@十文字 雪绘
+你们先忙你们自己的，门外面的那位，听了这么久，也该轮到你了吧。 [w]
+@r
+听了这句话，我跟濑尾都愣住了。学姐则是露出深不可测的促狭笑容看着活动室的木门。 [w]
+@playse storage="door_open_zhiya_short"
+@backlay
+@freeimage page="back" layer="1"
+@trans time="500" method="crossfade"
+@wt
+@r
+还没等我反应过来，伴随着“吱呀——”一声，门缓缓打开了，走进一位留着黑色短发的俏丽女生，眼神尖锐地简直能杀人。 [w]
+@r
+见状，我不禁倒吸一口凉气。 [w]
+@backlay
+@image left="1512" page="back" layer="2" top="220" storage="shizune_1_2_thinking" visible="true"
+@trans method="crossfade" time="50"
+@wt
+@move layer="2" path="(512, 220, 255)" time="500"
+@wm
+@r
+没错，来者正是夏目静音。 [w]
+@stopse
+@r
+然而此时的她给人的感觉与一天前大不相同，仿佛变了个人一般。 [w]
+@r
+她的眼神凌厉，毫不掩盖其中的攻击性，身上仿佛穿着一套带刺的铠甲一般令人感到难以接近。 [w]
+@backlay
+@freeimage layer="2"
+@image left="924" page="back" layer="2" top="220" storage="shizune_1_2_thinking" visible="true"
+@image left="150" page="back" layer="1" top="190" storage="yukie_1_1_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_7a3a4ec0_jp"
+@十文字 雪绘
+我没记错的话，你就是跟学弟一个班的夏目静音吧。 [w]
+@r
+学姐率先发难，她直勾勾地盯着夏目，毫不掩盖眼神中的嘲讽意味。 [w]
+@backlay
+@image left="150" page="back" layer="1" top="190" storage="yukie_1_3_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-4_a00f7db0_jp"
+@十文字 雪绘
+没想到传说中完美的美少女居然有个偷听别人说话的爱好啊，这可不是什么值得提倡的事哦。 [w]
+@r
+面对学姐的嘲讽，夏目毫不示弱地迎着她的眼神瞪了回去。 [w]
+;Tachie segment start
+@backlay
+@image left="924" page="back" layer="2" top="220" storage="shizune_1_1_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_e3f53ed0_jp"
+@夏目 静音
+学姐，我偷听你们说话确实不对，不过相信我，我有自己的理由。 [w]
+;Tachie segment start
+@backlay
+@image left="150" page="back" layer="1" top="190" storage="yukie_1_1_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_38546c10_jp"
+@十文字 雪绘
+哦？那就让我们听听你的理由吧，夏目小姐。 [w]
+@r
+学姐似乎觉得夏目的态度很有意思，饶有兴味地等着她解释。 [w]
+@r
+她却将身子转向了我和濑尾，深深地鞠了一躬。 [w]
+;Tachie segment start
+@backlay
+@freeimage layer="1" page="back"
+@image left="512" page="back" layer="2" top="220" storage="shizune_1_3_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_d4c1daa0_jp"
+@夏目 静音
+对不起，远山君，濑尾同学。其实……我之前偶然看到过濑尾同学……嗯，在绿园练习飞行的样子。 [w]
+@vo storage="A-4_d90c5390_jp"
+@夏目 静音
+从那时开始我就开始注意濑尾同学的一举一动了，渐渐地我掌握了她练习时间的规律。 [w]
+@vo storage="A-4_6714e1b0_jp"
+@夏目 静音
+之后我偶然听说远山君是魔法研究部的一员，想着他也许能帮上濑尾同学的忙才告诉了他昨天晚上去绿园看看。 [w]
+@vo storage="A-4_2caad130_jp"
+@夏目 静音
+看到远山君果然向濑尾同学伸出援手后，我开始好奇他和学姐会怎么解释濑尾同学身上的现象，又该怎么帮助她。 [w]
+;Tachie segment start
+@backlay
+@image left="512" page="back" layer="2" top="220" storage="shizune_1_2_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_935e1810_jp"
+@夏目 静音
+偷听十分抱歉，可是，我从小就对魔法之类的东西非常感兴趣，我真的没有办法控制自己的好奇心。我会保守秘密的。 [w]
+@r
+她向我们低下了头，刚才那种凌厉的感觉也收敛了起来。 [w]
+@主角
+虽说被人耍的团团转让我有些不爽，但总之还是让我帮上了濑尾的忙，我也就不计较了，你要道歉就向她道歉吧。 [w]
+;Tachie segment start
+@backlay
+@freeimage layer="2" page="back"
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_4_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_0e8c5e60_jp"
+@濑尾 翼
+没关系的，夏目学姐你快抬起头来，不用这样。 [w]
+@vo storage="A-4_0f190390_jp"
+@濑尾 翼
+学姐其实是在为我着想吧，与其说责备，不如说我应该感谢学姐才对呢。 [w]
+;Tachie segment start
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_3_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_79b30ef0_jp"
+@濑尾 翼
+至于好奇这方面我也理解，我不会计较的。 [w]
+@r
+听到了我们的话后，夏目慢慢抬起了头。 [w]
+;Tachie segment start
+@backlay
+@freeimage layer="0" page="back"
+@image left="512" page="back" layer="2" top="220" storage="shizune_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_2f6669a0_jp"
+@夏目 静音
+感谢远山君和濑尾同学宽宏大量。 [w]
+;Tachie segment start
+@backlay
+@freeimage layer="2" page="back"
+@image left="512" page="back" layer="1" top="190" storage="yukie_1_2_sad" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_9459e470_jp"
+@十文字 雪绘
+哼，既然学弟和小翼都原谅你了我也不好追究什么了，你可以走了。 [w]
+@r
+学姐扭过头去，显然是为没有看到有趣的展开而失望了。 [w]
+@r
+但是，夏目却转过身来看着学姐，没有走的意思。 [w]
+;Tachie segment start
+@backlay
+@freeimage layer="1" page="back"
+@image left="150" page="back" layer="1" top="190" storage="yukie_1_2_sad" visible="true"
+@image left="924" page="back" layer="2" top="220" storage="shizune_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_57c8bbc0_jp"
+@夏目 静音
+在走之前，我还有一件事想问一下学姐。 [w]
+;Tachie segment start
+@backlay
+@image left="150" page="back" layer="1" top="190" storage="yukie_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_d5f46100_jp"
+@十文字 雪绘
+哦？有点意思。就让我听听你的事情吧。 [w]
+@r
+学姐被夏目这句意料之外的话吸引住了。她又恢复了刚才饶有兴味的状态，玩味地看向夏目。 [w]
+;Tachie segment start
+@backlay
+@image left="924" page="back" layer="2" top="220" storage="shizune_1_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_c436c2a0_jp"
+@夏目 静音
+但是，这个事情我想只跟学姐一个人说。 [w]
+@r
+听了这句话，学姐脸上的笑容更浓了。 [w]
+;Tachie segment start
+@backlay
+@freeimage layer="1" page="back"
+@freeimage layer="2" page="back"
+@image left="512" page="back" layer="1" top="190" storage="yukie_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_2c4ec1e0_jp"
+@十文字 雪绘
+好了，学弟和小翼，你们没听到夏目小姐说的话吗？麻烦你们到外面待一会吧。 [w]
+@vo storage="A-4_aad11bf0_jp"
+@十文字 雪绘
+对了，如果你们也想偷听的话，我劝你们还是早点打消这个念头为好。 [w]
+@vo storage="A-4_e8b78540_jp"
+@十文字 雪绘
+学弟，你可别忘了，你隐瞒夏目的话的事我还没追究呢。 [w]
+@fadeoutbgm time="600"
+@playse storage="door_close_zhiya_short"
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@freeimage page="back" layer="1"
+@freeimage page="back" layer="2"
+@freeimage page="back" layer="0"
+@freeimage layer="0" page="back"
+@trans method="universal" rule="00" time="700" vague="32"
+@wt
+@wait time="500"
+@backlay
+@image page="back" layer="stage" storage="classroom_corridor" visible="true"
+@trans method="universal" rule="00" time="700" vague="32"
+@wt
+我后背不禁冒出冷汗，只能带着濑尾乖乖走出活动室，关上门，在拐角处的沙发上坐着面面相觑。 [w]
+@fadeinbgm time="200" storage="tubasa"
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_1_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@stopse
+@vo storage="A-4_fee35e90_jp"
+@濑尾 翼
+那个...学长，你跟夏目学姐关系很好吗？ [w]
+@r
+谢天谢地，濑尾打破了这尴尬的沉默。 [w]
+@主角
+没有，我跟她不是很熟，也没说过几句话。 [w]
+@vo storage="A-4_bdc20890_jp"
+@濑尾 翼
+那刚才夏目学姐说她告诉学长去绿园是怎么回事？ [w]
+@r
+于是我跟她讲述了昨天课上发生的事情。 [w]
+;Tachie segment start
+@backlay
+@freeimage layer="0" page="back"
+@image layer="stage" storage="black" page="back" visible="true"
+@trans method="universal" rule="17" time="800"
+@wt
+@wait time="700"
+@backlay
+@image left="512" page="back" layer="0" top="240" storage="tsubasa_1_3_calm" visible="true"
+@image layer="stage" storage="classroom_corridor" page="back" visible="true"
+@trans method="universal" rule="17" time="800"
+@wt
+;Tachie segment end
+@vo storage="A-4_3a1115e0_jp"
+@濑尾 翼
+原来是这么回事吗...... [w]
+@playse storage="door_open_zhiya_short"
+这时，活动室的门终于打开了，夏目和学姐从里面走了出来。 [w]
+@move time="200" path="(50, 240, 255)" layer="0"
+@wm
+@backlay
+@image left="570" page="back" layer="1" top="190" storage="yukie_1_2_calm" visible="true"
+@image left="1074" page="back" layer="2" top="220" storage="shizune_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+我不知道她们在刚才那段时间谈了什么，但是能明显感受到两人之间那种莫名紧张的气氛已经不存在了。 [w]
+夏目恢复到了昨天的样子，脸上挂着神秘却又饱含生机的笑容。一旁的学姐则还是一如既往地坏笑。 [w]
+@stopse
+@vo storage="A-4_dbcc1230_jp"
+@夏目 静音
+经过与学姐的谈话后，我下定决心了。 [w]
+@r
+夏目将双臂环抱在胸前，说出了她的决定： [w]
+;Tachie segment start
+@backlay
+@image left="1074" page="back" layer="2" top="220" storage="shizune_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_78c268d0_jp"
+@夏目 静音
+我决定——加入魔法研究部。 [w]
+@playse storage="shock_1_short"
+@r
+今天一连串的意外已经让我的大脑变得麻木了，我直接放弃了思考这句话的意义。 [w]
+;Tachie segment start
+@backlay
+@image left="570" page="back" layer="1" top="190" storage="yukie_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@stopse
+@vo storage="A-4_d4390a90_jp"
+@十文字 雪绘
+没有异议吧？那么我宣布，小静音正式成为魔法研究部的第四名部员！ [w]
+@playse storage="clap_few"
+@vo storage="A-4_a432a410_jp"
+@十文字 雪绘
+今天还真是收获颇丰啊，可喜可贺！ [w]
+;Tachie segment start
+@backlay
+@image left="50" page="back" layer="0" top="240" storage="tsubasa_1_3_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@stopse
+@vo storage="A-4_3ee19030_jp"
+@濑尾 翼
+欢迎夏目学姐一起来玩！ [w]
+@r
+翼也热情地欢迎了夏目的加入。 [w]
+@r
+这时，我终于理解了夏目说的那句话的含义。 [w]
+@主角
+夏目，你...为什么要参加这个社团啊？明明有很多社团抢着要你吧！ [w]
+;Tachie segment start
+@backlay
+@image left="1074" page="back" layer="2" top="220" storage="shizune_1_4_smile" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_dfc01d50_jp"
+@夏目 静音
+为什么呢……就像我刚才说的，我一直都对‘常识之外’的事物抱有好奇心呢。 [w]
+;Tachie segment start
+@backlay
+@image left="1074" page="back" layer="2" top="220" storage="shizune_1_1_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_0662a2d0_jp"
+@夏目 静音
+在亲眼见识到濑尾同学和学姐身上的奇迹之后，想要在近距离观察也是情理之中吧。 [w]
+;Tachie segment start
+@backlay
+@image left="1074" page="back" layer="2" top="220" storage="shizune_1_2_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_38dc9e10_jp"
+@夏目 静音
+而且我总有种感觉，加入这里会让我的生活变得更有趣一些。 [w]
+@r
+夏目这么说着，冲我眨了眨眼睛，露出小恶魔般的微笑。 [w]
+;Tachie segment start
+@backlay
+@image left="570" page="back" layer="1" top="190" storage="yukie_1_3_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_ef9d1250_jp"
+@十文字 雪绘
+不赖啊学弟，社团里可是有三个美少女欸，我都羡慕你的运气了。 [w]
+@r
+学姐在一旁挤眉弄眼地开玩笑，我却无暇搭理她，还在思索着刚才夏目的话。 [w]
+@r
+她的回答听上去合情合理，但却让我感到一种违和感。 [w]
+@r
+在她那神秘的微笑背后，似乎还藏着更多没能说出口的东西。 [w]
+;Tachie segment start
+@backlay
+@image left="570" page="back" layer="1" top="190" storage="yukie_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@playse storage="clap_onehit"
+@vo storage="A-4_b7aef7e0_jp"
+@十文字 雪绘
+好了，今天的会议总算是告一段落了，这下终于可以真正解散了！ [w]
+;Tachie segment start
+@backlay
+@image left="50" page="back" layer="0" top="240" storage="tsubasa_1_1_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_7e3f8000_jp"
+@濑尾 翼
+学长，明天见！ [w]
+@stopse
+@r
+濑尾元气满满地向我告别。 [w]
+;Tachie segment start
+@backlay
+@image left="1074" page="back" layer="2" top="220" storage="shizune_1_3_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+;Tachie segment end
+@vo storage="A-4_b1cbce10_jp"
+@夏目 静音
+远山君，明天要准时来哦，我可是很期待的。 [w]
+@r
+夏目在走过我身旁时轻声对我说到。 [w]
+@r
+而我只能呆立在原地，试图唤醒那被接二连三的冲击搞得宕机的大脑。 [w]
+@r
+命运的齿轮已经开始转动，如同海啸般的未来将不断冲击着我脆弱的现实。 [w]
+@r
+而现在我的心中，还只有一个模糊的预感。 [w]
+@fadeoutbgm time="600"
+@jump storage="A-5.ks"

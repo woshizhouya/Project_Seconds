@@ -1,0 +1,724 @@
+*start|A-1
+@dia
+@history output="true"
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@trans method="crossfade" time="700"
+@wt
+@fadeinbgm storage="park"  time=1200
+@r
+我亲眼见到了奇迹。 [w]
+@r
+无法用常识理解之物，无法用定律解释之物，无法用语言阐述之物。 [w]
+@r
+思绪混乱，语言沉滞，任何描述都如此苍白。 [w]
+@r
+时间流逝，空气流动，我的思维却依旧麻木。 [w]
+@r
+时间与空间，过去与未来，全部抛之脑后。 [w]
+@playse storage="inhale_deep"
+@ws canskip=true
+@playse storage="exhale_deep" 
+@r
+深呼吸，空气充满肺部，带着夏夜的凉意，我的思绪渐渐清晰。 [w]
+@backlay
+@image layer="stage" page="back" storage="greengarden_night" visible="true"
+@trans method="crossfade" time="600"
+@wt
+@r
+——难道，这就是我一直等待着的东西吗？ [w]
+@r
+我在心中发出平淡的疑问，像是在询问一件别人的什么事一样，而答案呼之欲出： [w]
+@stopse
+@playse storage="crack_1" 
+@r
+——是吗，是这样的啊。 [w]
+@r
+我没有吃惊，甚至没有叹息，只是平静地接受这个时刻的到来。 [w]
+@r
+不对，这并非平静，只是一种顿感和麻木。 [w]
+@stopse
+@playse storage="crack_2" 
+@r
+因为在这样的奇迹面前，我的一切想法，一切行动，都是那么的无力和脆弱。 [w]
+@r
+我只能接受，接受这个如喜马拉雅山脉一般不可撼动的事实： [w]
+@stopse
+@backlay
+@image layer="stage" page="back" storage="black" visible="true"
+@trans method=universal rule="30" vague=1 time="2000"
+@playse storage="glass_break" 
+@wt
+@r
+——我竭力维持的虚假的日常崩坏了。 [w]
+;[需求]transform = cut
+;[剧本注]场景：芳甲大学 - 绿园湖畔 （子夜）
+;[剧本注]环境：夏夜子时，万籁俱寂，微风，草叶湿润气息。远处路灯微光，湖畔石板路洒满清冷月光。
+@r
+万籁俱寂，只有风偶尔穿过树叶的沙沙声。空气微凉，混着草叶的湿润气息。 [w]
+@stopse
+@r
+远处的路灯将微弱的光亮洒在空无一人的柏油路上，而湖边的石板路上只盛着满月清冷的光辉。 [w]
+@r
+就在这片静谧之中，一个白色的身影悬浮在空中。 [w]
+@backlay
+@image layer="stage" page="back" storage="a1_tsubasa_fly" visible="true" top=-540
+@action time="0" zoom="200" layer="stage" page="back" module="LayerNormalZoomModule"
+@trans method="crossfade" time="800"
+@wt
+@action time="4000" layer="stage" x=0 y=540 module="LayerNormalMoveModule" delay="400"
+@wact layer="stage"
+@wait time="700"
+@backlay
+@image layer="stage" page="back" storage="a1_tsubasa_fly" visible="true" top=0
+@trans method="crossfade" time="700"
+@wt
+@r
+那是一位身着白色连衣裙的少女。此时她悬浮在距离地面大约一米的空中，长发安静地垂下。 [w]
+@r
+这景象本该令人毛骨悚然，但笼罩着她的，却是一种奇异的、近乎透明的微光。那光芒并不刺眼，柔和而温暖，像初春午后的阳光，驱散了夜晚的寒意。 [w]
+@r
+是月光。月光穿过上方枝叶交错的缝隙，筛落下斑驳的光点，轻柔地洒在她身上。照亮了她低垂的、秀丽的侧脸。 [w]
+@r
+她双眼紧闭，长长的睫毛在眼下投出淡淡的阴影。双手在胸前合十，姿态虔诚而安详。 [w]
+@playse storage="wind_gust"
+@r
+一阵微风悄然拂过。少女樱色的长发仿佛被无形的手托起，在夜空中无声地飘散、舞动。纯白的裙摆也微微扬起，露出纤细的脚踝和赤足。 [w]
+@r
+那双脚并非踩在实体上，而是轻盈地踏在流动的风上，维持着那不可思议的平衡。 [w]
+@r
+罢了，语言在这幅图景面前太过粗糙，这是无法言说之物，是多少人梦中的奇迹。 [w]
+@r
+少女的身体如古希腊的大理石雕像般典雅圣洁，而我就如同闯误入圣地的阿克泰翁一样，只能屏住呼吸，整个人蜷伏在几步之外的茂密草丛里窥视着神迹。 [w]
+@playse storage="heart_heavy"
+@wait time=2000 canskip=true
+@r
+心脏在胸腔里沉重地跳动，我竭力控制着每一次吸气和呼气，生怕一旦发出一丝声响就会惊扰眼前这非现实的画卷，让它像泡影般消散。 [w]
+@stopse
+@r
+此刻，我的心中只有纯粹的赞叹： [w]
+@r
+神啊，您为何能够创造出这样一副无比美丽的景象呢。 [w]
+@r
+为什么我会在深夜的绿园目睹这样的景象呢？ [w]
+@fadeoutbgm time=1200
+@backlay
+@image layer="stage" page="back" storage="black" visible="true" top=0
+@trans method="crossfade" time="550"
+@wt
+@r
+那就要回到十个小时前的下午，从那个平常的课前说起了。 [w]
+;[剧本注]场景：芳甲大学 - 教室 （下午）
+;[剧本注]环境：初夏午后，教室嘈杂，空调凉风，窗外蝉鸣。
+@backlay
+@image layer="stage" page="back" storage="classroom_empty" visible="true"
+@trans method="crossfade" time="700"
+@wt
+@fadeinbgm storage= "thecrowd_bgm" time=1200
+@r
+下午的课前，教室里弥漫着惯常的嘈杂。音量不高，是校园里特有的背景音。 [w]
+@r
+前排的两个女生凑在一起，兴奋地低声谈论着一个即将上映的有人气男星出场的电影。 [w]
+@npc id="女生A"
+预告片看了吗？他那个镜头太帅了！ [w]
+@npc id="女生B"
+当然！首映票我都订好了！ [w]
+@r
+在我右边隔了两个座位，两个男生正手舞足蹈地争论着昨晚的球赛的判罚。 [w]
+@npc id="男生C"
+那绝对是点球！裁判位置有问题，要不就是黑哨！ [w]
+@npc id="男生D"
+你看没看回放啊，百分百假摔！动作太夸张了！ [w]
+@fadeoutbgm time=1200
+@wb canskip=true
+@fadeinbgm storage="hero"
+@r
+每个人都有自己的事情做，每个人都在在享受着这段独一无二的大学时光。是啊，这样的时光不会再有第二段了，想到这里，我又不禁有些伤感…… [w]
+@r
+倒不是因为盛年不重来一日难再晨而伤感，而是因为我的大学时光与他人相比是如此乏味。 [w]
+@playse storage="wind_gentle" 
+@r
+我——芳甲大学二年级生远山健一，正坐在倒数第二排靠边的位置，百无聊赖地看向窗外的天空。 [w]
+@r
+初夏的下午，天空没有一丝云彩，显得格外的高远。这是能引起人无限遐思的天空，那蓝色让人想到未来，想到远方，让我们意识到自己的渺小与宇宙的广博。 [w]
+@r
+午后的阳光虽然刺眼但还没有那么晒，难得的好天气。 [w]
+@r
+这种天气待在教室里上课让我觉得有些浪费。 [w]
+@主角
+（唉，但是不上课我也没什么别的地方去啊，总在活动室缩着也不是个办法。） [w]
+@r
+更何况活动室还有那个魔女在，要是总跟她待在一起我恐怕也要变得不正常起来了。 [w]
+@r
+离上课还有几分钟，教授还没来，按惯例应该已经到了才是。 [w]
+@主角
+（好无聊啊……） [w]
+@r
+包里看了几页的小说也懒得掏出来，手机都没有力气刷。 [w]
+@r
+课前预习？说什么蠢话。 [w]
+@stopse
+@r
+我有些无聊地看着墙上的挂钟，秒针一格一格慢吞吞地移动着，仿佛行列式中一板一眼地踢着正步的士兵。这种等待的时间，总是显得格外漫长。 [w]
+@r
+我试着回想包里那本小说的情节，但思绪有些涣散，怎么也提不起劲来。我变得烦闷起来。 [w]
+@r
+但是，归根结底，这种局面不还是我一手造成的吗？ [w]
+@r
+不是我自己为了那个约定而来到这里，然后又自顾自地失去了动力，浑浑噩噩度日吗？ [w]
+@r
+不也是我自己固执地封闭内心，不与同学交流，班级活动也不参加，最终被大家当作空气吗？ [w]
+@r
+——这一切都是我的选择，这就是我所期望的日常生活，不是吗？ [w]
+@r
+好了，好了，我知道了，已经够了。 [w]
+@r
+我狠狠地盯着桌面，仿佛期待着它来为我辩解几句，可不为所动的白色塑料桌面坚硬地反射着我的视线，让我感到更加羞愧。 [w]
+@fadeoutbgm time=2000
+@r
+这时，教室里的气氛突然发生了微妙的改变。我抬起头来向讲台看去，那里依然没有教授的身影。 [w]
+@主角
+（教授怎么还不来？是有什么临时安排吗？） [w]
+@playse storage="pat_shoulder_1"
+@r
+就在这时，我的右侧肩膀被轻轻拍了一下。 [w]
+@fadeinbgm storage="sizine" time=1200
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@stopse
+@vo storage="A-1_84704c60_jp"
+@npc id="女生"
+同学，打扰了。请问你旁边的位置有人吗？ [w]
+@r
+我转过头。一个面容姣好的黑发女生站在过道旁，微微喘着气，似乎是踩着点赶来上课的。 [w]
+@r
+她的脸上带着歉意的微笑，不知为何，我总觉得她看起来有些面熟。 [w]
+@主角
+啊，没有…….请坐。 [w]
+@r
+我条件反射地做出了回答，同时下意识地往旁边挪了挪。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_ccca36a0_jp"
+@npc id="女生"
+谢谢。 [w]
+@playse storage="sit_chair"
+@r
+她给了我一个微笑，随即在旁边的座位坐下，开始在书包里翻找东西。 [w]
+@stopse
+@playse storage="rummage_schoolbag_2"
+@主角
+（今天是怎么回事，这座位怎么还有人坐了。） [w]
+@r
+旁边的位置突然有人坐了，这让我有些不习惯。 [w]
+@r
+我旁边的这个座位平时总是空的，渐渐地我都快把这当作一种约定俗成了。 [w]
+@主角
+（不过也好，省得我看着那片空位胡思乱想。） [w]
+@stopse
+@r
+我一边收回目光，一边小声嘟囔道。 [w]
+@playse storage="ringtone_school_short"
+@r
+上课铃适时响起。 [w]
+@r
+我收起思绪，将注意力集中接下来的课上。 [w]
+@stopse
+@playse storage="step_one_sneak_short"
+@r
+满头白发的教授夹着讲义匆匆走进来，老花镜片后的眼神扫视全场。 [w]
+@r
+PPT亮起，熟悉的流程开始。 [w]
+@stopse
+@playse storage="book_filps"
+@r
+我翻开笔记本，刚拿起笔准备记录，右肩又被轻轻碰了一下。是那个女生。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_2_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@stopse
+@vo storage="A-1_08ddda10_jp"
+@npc id="女生"
+同学，抱歉……我忘记带课本了，能跟你一起看一下吗？ [w]
+@playse storage="clap_onehit"
+@r
+她双手合十，声音放得很轻，带着恳求的眼睛直直地看向我。恐怕没有人会拒绝她的请求吧。 [w]
+@主角
+哦…行啊。给，你看吧，反正我主要抄PPT。 [w]
+@stopse
+@playse storage="push_overdesk_light"
+@r
+我直接把书推了过去。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_3_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_bcbaabf0_jp"
+@npc id="女生"
+这不太好吧，还是…… [w]
+@主角
+没关系，你拿去看就是了。 [w]
+@stopse
+@r
+我打断了她的话，摇了摇头，示意了一下讲台方向。教授的目光正扫过这边。 [w]
+@r
+她点点头，不再推辞，小声说了句"谢谢"，接过了书。 [w]
+@backlay
+@freeimage layer="0" page="back"
+@trans method="crossfade" time="500"
+@wt
+@r
+我再次转过头来，开始机械地在笔记本上记下PPT上的内容。 [w]
+@fadeoutbgm time=700
+@wb canskip=true
+@fadeinbgm storage="summer_insect_4_bgm" time=1200
+@r
+讲台上教授苍老的声音，中性笔尖在纸上摩擦的声音，翻书时书页的声音，以及窗外似乎永远不会停止的蝉鸣，这就是我的日常。 [w]
+@r
+遥远的约定和痛苦的回忆都被我用这个名为"日常"的谎言掩盖。现在的我，只是一字一字地抄着笔记。 [w]
+@r
+当PPT上出现"参见P 53 定理11"的字样时，我在不经意间转过头看了一眼——这才终于把那个女生的容貌完全收于眼中。 [w]
+@fadeoutbgm time=1200
+@backlay
+@freeimage layer="0" page="back"
+@image layer="stage" page="back" storage="a1_shizune_classroom" visible="true"
+@trans method="crossfade" time="700"
+@wt
+@fadeinbgm storage="sizine" time=1200
+@r
+女生正专注地看着课本，笔尖轻轻抵着下巴，似乎在思考。乌黑的发丝在小巧的耳朵边垂落，衬得侧脸和脖颈的皮肤格外白皙。 [w]
+@主角
+（哎，她好像是那个夏目……静音？） [w]
+@r
+我突然知道她为什么看着眼熟了。 [w]
+@r
+她的名字应该是夏目静音，就连我这样的边缘人都听说过她的名声。 [w]
+@r
+她不仅是全系成绩第一，科科考试都接近满分，而且容貌还极为标致，是公认的优等生模范。 [w]
+@r
+——我回忆起第一次遇见她的场景，那是在大一的开学典礼前。 [w]
+@backlay
+@image layer="5" page="back" storage="fliter_memory_" visible="true"
+@image layer="stage" page="back" storage="playground_outside" visible="true"
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_3_worried" visible="true"
+@trans method="universal" time="700" vague="64" rule="23"
+@wt
+@playse storage="step_one_slow"
+@r
+当时我正在前往开学典礼的路上慢悠悠地走着，突然看到前面的十字路口处有个女生在焦急地左顾右盼，似乎在找什么。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_2_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_8b6a13a0_jp"
+@npc id="女生"
+(居然没看到这种小事吗？真是的…) [w]
+@r
+女生似乎在抱怨着什么。 [w]
+@r
+去问问她有什么事然后帮她一把？抱歉，我当时可没有这种助人为乐的情怀。 [w]
+@r
+于是我装作若无其事地从她旁边走过，祝愿她会得到帮助吧。 [w]
+@stopse
+@r
+没想到我刚走出去两步，身后就传来一个声音。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_4_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_506e2970_jp"
+@npc id="女生"
+同学，请问你知道举办开学典礼的礼堂在哪里吗？ [w]
+@r
+事已至此，装聋作哑也太过无礼了。我转过身来，看向眼前的女生。 [w]
+@r
+女生梳着齐肩的短发，上身穿着雪白的衬衫，系着领结，下身是典雅的格子裙，整个人都透露出一种优雅的气质。 [w]
+@主角
+（这女生还真是够漂亮的……） [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_1_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_f9683310_jp"
+@npc id="女生"
+所以同学，能麻烦你指一下路吗，我是大一的新生。 [w]
+@r
+似乎是看我没有说话，女生又说了一遍她的请求。 [w]
+@主角
+正好我也要去参加开学典礼，如果不介意的话我带你一起去吧。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_4_smile" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_34f6c490_jp"
+@npc id="女生"
+谢谢学长，真是帮了大忙了。 [w]
+@r
+女生向我鞠躬致谢，我只能带着苦笑连连摆手。 [w]
+@主角
+没关系的。而且我也不是学长，跟你一样都是大一新生。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_2_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_9f45a750_jp"
+@npc id="女生"
+嗳？对不起，我看同学你走的这么不慌不忙还以为是高年级的学长…… [w]
+@主角
+我平时走路就是这个速度啊，算了，你跟着我走吧，礼堂离这里没多远。 [w]
+@playse storage="step_two_slow_stone"
+@r
+于是我迈开脚步往礼堂走去，不知什么时候身后的女生走到了我身旁，与我并肩走着。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_fdc615e0_jp"
+@npc id="女生"
+对了同学，你是什么专业的啊？ [w]
+@主角
+哦，我是航空航天专业的。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_1_surprised" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_d56353f0_jp"
+@npc id="女生"
+好巧诶，我们是一个专业的。 [w]
+@主角
+是吗？毕竟芳甲大学的这个专业是特色嘛。 [w]
+@stopse
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_ae3edcb0_jp"
+@npc id="女生"
+确实呢。 [w]
+@主角
+前面就是礼堂了，我也要去找自己的座位了。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_31c75650_jp"
+@npc id="女生"
+好，非常感谢。话说忘了问同学你的名字了，能告诉我吗? [w]
+@主角
+我叫远山健一，你呢？ [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_1a47e020_jp"
+@夏目 静音
+我叫夏目，夏目静音。那远山同学，之后再见了。 [w]
+@backlay
+@freeimage layer="0" page="back"
+@trans method="crossfade" time="500"
+@wt
+@r
+我没有说话，向她摆了摆手，汇入了进场的人流中。 [w]
+@r
+这时，我突然感觉一个锐利的目光正在看向我，那感觉仿佛要把我的内脏都刺穿。我顿时感到一股寒意。 [w]
+@r
+我立刻回头，却没有发现任何人的视线，夏目也早已不站在那里了。 [w]
+@r
+随后在开学典礼的学生代表致辞环节时，我看到夏目静音缓缓走上演讲台开始致辞，这时我才知道她是我们那届的第一名——不过这都是后话了。 [w]
+@r
+后来我就再也没跟她有过接触，只是上课时偶尔能遇见。不过那时她与我已经是两个世界的人了。 [w]
+@backlay
+@freeimage layer="5" page="back"
+@image layer="stage" page="back" storage="classroom_empty" visible="true"
+@freeimage layer="0" page="back"
+@trans method="universal" time="700" vague="64" rule="22"
+@wt
+@主角
+（话说回来，好像每次遇见她时，她都是一个人，从没见过她跟其他同学聊天，是没什么朋友吗？） [w]
+@r
+可能是因为她身上的大家闺秀气质和光环太过耀眼吧。 [w]
+@r
+要是我就单凭这点就判断她跟我是一路人就未免太可笑了。 [w]
+@主角
+（怎么会有这样的人呢？头脑灵光，长得又漂亮，气质又文雅。） [w]
+@r
+她的未来想必会是一帆风顺吧。 [w]
+@fadeoutbgm time=1200
+@主角
+（相比之下，有的人却……） [w]
+@fadeinbgm time=1200 storage="park"
+@r
+我想到她本应拥有的未来，她本应度过的，平凡的人生。 [w]
+@r
+我的心狠狠地沉了下去。 [w]
+@r
+甩了甩头，抛开无用的思绪，我继续麻木的抄写着PPT的内容。 [w]
+@主角
+（我这是在为了什么呢？） [w]
+@r
+仅仅是为了那个约定而装出的样子，一个假装充实度过人生的谎言。 [w]
+@r
+我动用麻木的双手记下的，只是一个拙劣的借口。 [w]
+@主角
+（心，你看到了大概会笑话我吧。我终究，还是没能成为跟你约定的那个样子啊。） [w]
+@r
+空调嗡嗡地吹出凉风，笔在纸上滑动发出沙沙的声响，台上教授的声音含糊不清。 [w]
+@r
+这就是我的常识，我的日常，奇迹已成为过去，我已不再抱有任何期待。 [w]
+@fadeoutbgm time=1200
+@npc id="教授"
+……那么，这个基础理论模型的核心假设是什么？有同学知道吗？ [w]
+@r
+教授的声音在安静的教室里显得格外清晰。他推了推眼镜，目光在座位间逡巡。 [w]
+@r
+我心里一紧，刚才那段好像讲了这个？但具体内容……糟了，完全没听进去。 [w]
+@npc id="教授"
+好，那就请学号是24374145的远山健一同学，你来回答一下这个问题。 [w]
+@r
+还真是怕什么来什么，我在心中咒骂着。 [w]
+@playse storage="sit_chair"
+@r
+瞬间，我感觉所有人的视线都集中过来，空气似乎凝固了。我站起来，喉咙有些发干。 [w]
+@主角
+额，核心假设是…… [w]
+@stopse
+@r
+我盯着PPT上密密麻麻的字，大脑一片空白，什么也想不起来。手心开始冒汗。 [w]
+@playse storage="thecrowd"
+@wait time=3500 canskip=true
+@stopse
+@r
+就在这时，旁边传来极其细微的声音，那是只有在旁边的我能听到的，微弱的不能再微弱的声音。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_2_worried" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_9b019d40_jp"
+@夏目 静音
+…流体可以被连续的流场描述…流场中的每一个点都具有均匀的性质。 [w]
+@playse storage="knock_book_pen_1"
+@r
+同时，她的笔尖在书上轻轻点了两下。 [w]
+@r
+我立刻抓住了这根伸出来的救命稻草。 [w]
+@主角
+是流体可以被连续的流场描述和流场中的每一个点都具有均匀的性质！ [w]
+@r
+声音有点颤抖，但好歹把答案说出来了。 [w]
+@npc id="教授"
+嗯，正确。回答时可以再自信些。坐下吧。 [w]
+@r
+教授点点头，继续讲课。 [w]
+@stopse
+@fadeinbgm storage="sizine" time=1200
+@playse storage="sit_chair"
+我坐下，暗暗松了口气。悄悄看了一眼旁边的夏目。 [w]
+@r
+她依旧专注地看着课本，仿佛刚才的一切与她无关。只是她握着笔的手指，似乎放松了一些。 [w]
+@r
+（谢谢了）我在心中道了声谢，对这位优等生同学多了几分感激。 [w]
+@r
+后半节课，我努力集中精神，直到下课铃终于响起，教室里重新热闹起来。 [w]
+@stopse
+@playse storage="push_overdesk_light"
+@r
+夏目把课本轻轻推回我面前。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_2_sad" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_abb41ce0_jp"
+@夏目 静音
+对不起啊同学，让你一节课都没看书，我还是还给你吧。 [w]
+@主角
+没事，我看PPT就行，反正看也看不太懂，还是你看利用率更高一些。 [w]
+@主角
+对了，刚才上课提问的事，谢谢了。 [w]
+@stopse
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_4_smile" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_8b24c130_jp"
+@夏目 静音
+什么叫利用率啊，好奇怪的说法。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_56079ec0_jp"
+@夏目 静音
+那种小事不重要的啦，你不是也帮过我吗，远山健一同学？ [w]
+@r
+她掩着嘴轻笑道。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_5_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_194117f0_jp"
+@夏目 静音
+我叫夏目静音，去年在开学典礼见过的，还麻烦过你指路来着，不记得了？ [w]
+@主角
+没有没有，我当然记得夏目同学，毕竟你很有名嘛。 [w]
+@主角
+不过你能记得我的名字我还是挺惊讶的。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_6474ad60_jp"
+@夏目 静音
+毕竟咱们一个系的嘛，经常一起上课，知道名字也不奇怪吧。 [w]
+@playse storage="walk_stand"
+@r
+说着，她凑过来看了看我的笔记本，有些敬佩似的说道： [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_1_excited" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_209a7020_jp"
+@夏目 静音
+每次看到远山同学都在记笔记呢…真的是很认真啊。 [w]
+@主角
+ 没什么大不了的，只是把PPT上的内容抄下来而已，其实我根本就没怎么听课。 [w]
+@r
+听了她的话，我有些不好意思起来。 [w]
+@stopse
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_62bd8020_jp"
+@夏目 静音
+那也很了不起啊，能坚持下去还是不容易的。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_2_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_a80dedd0_jp"
+@夏目 静音
+话说这节课老师也是的，平时都不发PPT，还是新开的课，资料也找不到。 [w]
+@主角
+说的就是呢，这东西有什么非学不可的必要吗？ [w]
+@r
+我无意间开始发起了牢骚，是夏目对我的态度太温柔导致的吗？ [w]
+@主角
+抱歉，让你听我发牢骚。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_4_smile" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_6e2448c0_jp"
+@夏目 静音
+呵呵，没关系的，我也时常这么觉得呢。隔了一年多，终于又能和远山同学说上话了，真好。 [w]
+@r
+她用手背掩住嘴，露出一个无比纯洁的笑容，那笑容太过闪耀，让我有些睁不开眼睛。 [w]
+@主角
+为什么这么说？我之前只是帮了你件小事而已吧。 [w]
+@r
+我还是忍不住问了。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_2_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_a2805a70_jp"
+@夏目 静音
+为什么啊…… [w]
+@r
+她把食指轻轻竖在唇边，侧头看着我，眼中闪过一丝狡黠的光。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_7d7400f0_jp"
+@夏目 静音
+那是少女的秘密哦。 [w]
+@playse storage="ringtone_school_short"
+@r
+这时，上课铃打响，她转过头去准备听课，只留下一旁被搞得心乱如麻的我胡思乱想。 [w]
+@backlay
+@freeimage page="back" layer="0"
+@trans time="400" method="crossfade"
+@wt
+@r
+她的态度让我捉不到头脑，更让我感到害怕的是，一看到她的笑容我的心就不受控制地狂跳起来。 [w]
+@r
+我暗自咒骂没出息的自己，怎么，跟女生说个话就紧张成这样！这个女生不就是可爱一些吗。 [w]
+@r
+这段对话让本就不习惯的我坐立难安。[w]
+@r
+接下来的一节课，我总会不自觉的用余光扫过夏目。[w]
+@r
+好吧我承认，是非常可爱！不过这也不是借口！ [w]
+@stopse
+@主角
+（这个女生到底是怎么回事？） [w]
+@backlay
+@image layer="stage" storage="black" page="back" visible="true"
+@trans method="universal" rule="17" time="800"
+@wt
+@wait time="700"
+@backlay
+@image layer="stage" storage="classroom_empty" page="back" visible="true"
+@trans method="universal" rule="17" time="800"
+@wt
+@playse storage="ringtone_school_short"
+@r
+下课铃终于响了。夏目收拾好书本，再次看向我。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_4_smile" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_df7152a0_jp"
+@夏目 静音
+远山君，课本再次感谢。这个人情，我会记住的。 [w]
+@stopse
+@主角
+真的不用放在心上，举手之劳…… [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_1_thinking" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@r
+我连忙说着。但话未说完，我忽然察觉到她的眼神变了。 [w]
+@r
+她的目光落在我身上，却仿佛穿透了我，投向某个极其遥远的地方。一种空灵、抽离的气息从她身上散发出来，慢着，这个感觉我之前似乎……. [w]
+@r
+但这种感觉只存在了仅仅一瞬，马上就消失的无影无踪，快得让人以为是错觉。下一刻，她又恢复了跟平时一样的温和的微笑。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_3_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_95b09740_jp"
+@夏目 静音
+是这样吗…那就把这个当作还你的人情吧。 [w]
+@backlay
+@image left="512" page="back" layer="0" top="220" storage="shizune_1_1_calm" visible="true"
+@trans time="500" method="crossfade"
+@wt
+@vo storage="A-1_6e6af680_jp"
+@夏目 静音
+今晚12点，去绿园一趟吧。会有好事发生的。 [w]
+@playse storage="walk_fast"
+@r
+说完这番令人摸不着头脑的话后，没等我回应，也不给我询问的机会，她已经转身，脚步轻快地汇入了下课离开的人群中。 [w]
+@backlay
+@freeimage page="back" layer="0"
+@trans time="400" method="crossfade"
+@wt
+@r
+我站在原地，手里拿着刚刚从她手上归还的课本。 [w]
+@主角
+绿园？十二点？好事？ [w]
+@stopse
+@r
+我低声重复着这几个词，困惑又带着一丝莫名被牵引的好奇。她最后的那个微笑，深深地印在我的脑海里，难以抹去。 [w]
+@r
+不知为何，我觉得那个微笑莫名地令人感到悲伤。 [w]
+@fadeoutbgm time="600"
+@jump storage="A-2.ks"
