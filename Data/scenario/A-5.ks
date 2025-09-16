@@ -56,11 +56,21 @@
 @trans method="universal" rule="00" time="700" vague="32"
 @wt
 @r
+就像以往我已经度过无数个，今后也将度过无数个的日子一样。 [w]
+@r
 我一如既往地在昏昏沉沉中起床，上课，就餐。 [w]
 @r
-虽然课上讲授的内容丝毫没有进入我的脑海中，但我却有一种莫名的充实感。 [w]
+寝室，教室，食堂，再经典不过的路线。 [w]
+@r
+历经多代优化，路径运算已接近完美，我闭着眼睛都能完成。 [w]
+@r
+虽然课上讲授的内容只变成了笔记本上一行行看不懂的公式，我却有一种莫名的充实感。 [w]
 @r
 ——啊啊，这就是我再熟悉不过的的日常啊。 [w]
+@r
+日常，多美的词汇啊，赞美日常。 [w]
+@r
+我装模作样地在胸口画了一个十字，向这个伟大的词汇致敬。 [w]
 @r
 没有夏目来打扰我课上的清闲，也没有翼突然从空中俯冲下来。目光所及之处只有一成不变的走廊与教室。 [w]
 @backlay
@@ -83,7 +93,10 @@
 @image layer="stage" page="back" storage="black" visible="true"
 @trans method="universal" rule="00" time="700" vague="32"
 @wt
-@wait time="500"
+@r
+吱呀作响的木门在我身后关闭，甜美的日常被我留在了身后。 [w]
+@r
+我的面前是属于魔法，奇迹，混乱的领域。 [w]
 @backlay
 @image layer="stage" page="back" storage="activity_room" visible="true"
 @freeimage layer="0" page="back"
@@ -124,6 +137,8 @@
 说什么迟到，学姐根本没定具体时间好吧。 [w]
 @主角
 还不是一时兴起，才把大家都叫过来的。 [w]
+@r
+唉，还是要接受现实啊。 [w]
 @r
 这个魔女，明明知道我不喜欢这种活动，还非要把我也拉上。 [w]
 @backlay
@@ -675,6 +690,12 @@
 @action start="0" end="500" time="10000" layer="stage" module="LayerLoopMoveXModule"
 @r
 一瞬间，一股热浪袭来，吹过仍然呆站在走廊里的我们。 [w]
+@r
+闭塞的走廊尽头处是一片安静，广大的蓝色。 [w]
+@r
+那是一片晴朗的初夏天空。 [w]
+@r
+通往门外的台阶仿佛能直接抵达那片天空之中。 [w]
 @r
 门外阳光耀眼，湛蓝的天空与泛黄的混凝土地面衬出一道独特而又靓丽的风景。 [w]
 @r
@@ -1253,13 +1274,11 @@ NONONO，如果直接说出来就太无趣了。 [w]
 @vo storage="A-5_704eddb0_jp"
 @十文字 雪绘
 ——我可没说那个死宅学弟的猜想是正确的哦。 [w]
-;Tachie segment start
 @backlay
 @image left="100" page="back" layer="0" top="240" storage="tsubasa_1_4_surprised" visible="true"
 @image left="924" page="back" layer="1" top="190" storage="yukie_1_3_calm" visible="true"
 @trans time="500" method="crossfade"
 @wt
-;Tachie segment end
 @vo storage="A-5_c97db960_jp"
 @十文字 雪绘
 很可惜，学弟，虽然你的猜想听上去很有道理，但却并不是正确的答案。 [w]
@@ -2088,15 +2107,13 @@ Q.E.D. [w]
 （会再次变得，有意义吗？） [w]
 @r
 我从包里掏出《飞行器设计原理》的笔记，简单翻了一下，确认上面没有什么和心有关的内容，再递给夏目。 [w]
-@主角
-小心点，别弄坏了。 [w]
 @backlay
 @image left="512" page="back" layer="0" top="220" storage="shizune_1_1_smile" visible="true"
 @trans time="500" method="crossfade"
 @wt
-@vo storage="A-5_1278f420_jp"
+@vo storage="vaccum"
 @夏目 静音
-嗯，谢谢远山君，我一定会爱护的。 [w]
+谢谢远山君，我一定会爱护的。 [w]
 @vo storage="A-5_4d3edc40_jp"
 @夏目 静音
 等我这边腾写完了，就立即还给你。 [w]
@@ -2121,7 +2138,7 @@ Q.E.D. [w]
 @r
 我再次为夏目的积极感到惊讶——不过既然是为了笔记的事，那也没办法。 [w]
 @r
-原来E人之间平日里都是这样相处的吗？我一边想着我永远不会知道答案的问题，一边添加了夏目的好友。 [w]
+原来可以这么轻松地问别人的账号ID吗？我一边想着我永远不会知道答案的问题，一边添加了夏目的好友。 [w]
 @r
 夏目随即给我发了一张可爱小狗的表情。 [w]
 @r
@@ -2134,7 +2151,7 @@ Q.E.D. [w]
 @夏目 静音
 今天谢谢远山君了，之后我一定会找机会报答你的。 [w]
 @主角
-没关系的，就是套笔记而已，无所谓的。 [w]
+没关系的，就是借笔记而已，无所谓的。 [w]
 @backlay
 @image left="512" page="back" layer="0" top="220" storage="shizune_1_4_thinking" visible="true"
 @trans time="500" method="crossfade"
